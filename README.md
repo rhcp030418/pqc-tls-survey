@@ -29,6 +29,12 @@
 - [직접 분석 로그와 인증서](evidence/direct/) · [프로그램 로그와 인증서](evidence/program_final/) · [원본 로그에서 값을 찾을 수 있는 94개 행 위치](qa/evidence_anchors.csv)
 - [실측 결과 검증 코드](src/verify_results.py) · [회귀 테스트](src/test_survey_tls.py) · [검증 결과 요약](qa/verification_summary.json)
 
+## 11월 30일 후속 실험
+
+정부24·대한민국 정책브리핑·다음에서 도메인별 IP를 고정하고 TLS 1.3 제안 그룹만 바꿨다. 기존 그룹 목록에서는 세 곳 모두 X25519를 협상했다. 하이브리드만 제안한 연결은 세 곳 모두 핸드셰이크를 완료하지 못했다. 이 6건은 10월 본조사와 별도다.
+
+[세 도메인의 조건별 로그와 해석](evidence/followup_20261130/) · [후속 실측 CSV](evidence/followup_20261130/results.csv) · [후속 실험 검증 코드](src/verify_tls_followup.py)
+
 ## 저장된 결과 검증
 
 저장소를 내려받아 최상위 폴더에서 실행한다. 첫 번째 Python 명령은 검증에 쓰이는 패키지를 설치한다. 이후 두 검증 명령은 저장된 자료만 사용한다.

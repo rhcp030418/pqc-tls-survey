@@ -81,3 +81,8 @@ verify_results.py는 본 패키지의 고정 직접 조사와 program_final을 �
   ML-KEM 키 교환 적용과 인증서의 PQC 전자서명 전환은 별도 항목이다.
   공개 웹 자료는 용어·판정 기준의 근거이며 개별 사이트 관측값을 대신하지 않았다.
   확인 불가 0개는 본연결의 핵심 판정에 한정된다. 전체 사이트의 지원 범위는 미조사이다.
+
+11월 30일 후속 실험
+  evidence/followup_20261130/results.csv  도메인 3곳의 A·B 연결 6건
+  evidence/followup_20261130/run.json  실행 조건과 명령
+  python src/verify_tls_followup.py  저장된 후속 실험 대조

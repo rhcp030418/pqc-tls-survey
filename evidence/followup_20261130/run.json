@@ -1,0 +1,164 @@
+{
+  "started_at": "2026-11-30T02:12:07.503+09:00",
+  "openssl_version": "OpenSSL 3.6.0 1 Oct 2025 (Library: OpenSSL 3.6.0 1 Oct 2025)",
+  "openssl_sha256": "ce0c08bd3a302496d8138e577c62767aa9bf3c2b898f528d1097f25dd63ae04d",
+  "ca_file": "evidence/ca-bundle.pem",
+  "ca_sha256": "796f1389bfea13c0ed78f663b765baaff54a508e5483786bd6ece73c5e3e3cbe",
+  "timeout_seconds": 20,
+  "conditions": {
+    "A": "X25519MLKEM768:X25519:P-256:P-384",
+    "B": "X25519MLKEM768"
+  },
+  "pinned_ipv4": {
+    "www.gov.kr": "125.60.35.230",
+    "www.korea.kr": "27.101.217.76",
+    "www.daum.net": "121.53.105.193"
+  },
+  "connections": [
+    {
+      "domain": "www.gov.kr",
+      "condition": "A",
+      "argv": [
+        "openssl",
+        "s_client",
+        "-4",
+        "-connect",
+        "125.60.35.230:443",
+        "-servername",
+        "www.gov.kr",
+        "-verify_hostname",
+        "www.gov.kr",
+        "-CAfile",
+        "evidence/ca-bundle.pem",
+        "-no-CApath",
+        "-no-CAstore",
+        "-verify_return_error",
+        "-tls1_3",
+        "-groups",
+        "X25519MLKEM768:X25519:P-256:P-384",
+        "-no_ign_eof"
+      ]
+    },
+    {
+      "domain": "www.gov.kr",
+      "condition": "B",
+      "argv": [
+        "openssl",
+        "s_client",
+        "-4",
+        "-connect",
+        "125.60.35.230:443",
+        "-servername",
+        "www.gov.kr",
+        "-verify_hostname",
+        "www.gov.kr",
+        "-CAfile",
+        "evidence/ca-bundle.pem",
+        "-no-CApath",
+        "-no-CAstore",
+        "-verify_return_error",
+        "-tls1_3",
+        "-groups",
+        "X25519MLKEM768",
+        "-no_ign_eof"
+      ]
+    },
+    {
+      "domain": "www.korea.kr",
+      "condition": "A",
+      "argv": [
+        "openssl",
+        "s_client",
+        "-4",
+        "-connect",
+        "27.101.217.76:443",
+        "-servername",
+        "www.korea.kr",
+        "-verify_hostname",
+        "www.korea.kr",
+        "-CAfile",
+        "evidence/ca-bundle.pem",
+        "-no-CApath",
+        "-no-CAstore",
+        "-verify_return_error",
+        "-tls1_3",
+        "-groups",
+        "X25519MLKEM768:X25519:P-256:P-384",
+        "-no_ign_eof"
+      ]
+    },
+    {
+      "domain": "www.korea.kr",
+      "condition": "B",
+      "argv": [
+        "openssl",
+        "s_client",
+        "-4",
+        "-connect",
+        "27.101.217.76:443",
+        "-servername",
+        "www.korea.kr",
+        "-verify_hostname",
+        "www.korea.kr",
+        "-CAfile",
+        "evidence/ca-bundle.pem",
+        "-no-CApath",
+        "-no-CAstore",
+        "-verify_return_error",
+        "-tls1_3",
+        "-groups",
+        "X25519MLKEM768",
+        "-no_ign_eof"
+      ]
+    },
+    {
+      "domain": "www.daum.net",
+      "condition": "A",
+      "argv": [
+        "openssl",
+        "s_client",
+        "-4",
+        "-connect",
+        "121.53.105.193:443",
+        "-servername",
+        "www.daum.net",
+        "-verify_hostname",
+        "www.daum.net",
+        "-CAfile",
+        "evidence/ca-bundle.pem",
+        "-no-CApath",
+        "-no-CAstore",
+        "-verify_return_error",
+        "-tls1_3",
+        "-groups",
+        "X25519MLKEM768:X25519:P-256:P-384",
+        "-no_ign_eof"
+      ]
+    },
+    {
+      "domain": "www.daum.net",
+      "condition": "B",
+      "argv": [
+        "openssl",
+        "s_client",
+        "-4",
+        "-connect",
+        "121.53.105.193:443",
+        "-servername",
+        "www.daum.net",
+        "-verify_hostname",
+        "www.daum.net",
+        "-CAfile",
+        "evidence/ca-bundle.pem",
+        "-no-CApath",
+        "-no-CAstore",
+        "-verify_return_error",
+        "-tls1_3",
+        "-groups",
+        "X25519MLKEM768",
+        "-no_ign_eof"
+      ]
+    }
+  ],
+  "ended_at": "2026-11-30T02:12:10.946+09:00"
+}

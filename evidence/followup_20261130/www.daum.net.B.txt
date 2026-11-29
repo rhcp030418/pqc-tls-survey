@@ -1,0 +1,7 @@
+Connecting to 121.53.105.193
+ssl/tls alert handshake failure (SSL alert number 40)
+no peer certificate available
+SSL handshake has read 7 bytes and written 1421 bytes
+Verification: OK
+Protocol: TLSv1.3
+Verify return code: 0 (ok)
