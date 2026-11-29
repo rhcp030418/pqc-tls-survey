@@ -1,0 +1,13 @@
+id,sector,name,domain
+F1,금융,KB국민은행,www.kbstar.com
+F2,금융,신한은행,www.shinhan.com
+F3,금융,우리은행,www.wooribank.com
+G1,공공,정부24,www.gov.kr
+G2,공공,국세청 홈택스,www.hometax.go.kr
+G3,공공,대한민국 정책브리핑,www.korea.kr
+P1,포털,네이버,www.naver.com
+P2,포털,다음,www.daum.net
+P3,포털,네이트,www.nate.com
+E1,전자상거래,쿠팡,www.coupang.com
+E2,전자상거래,11번가,www.11st.co.kr
+E3,전자상거래,G마켓,www.gmarket.co.kr

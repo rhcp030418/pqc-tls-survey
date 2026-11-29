@@ -1,0 +1,11 @@
+AI가 개별적으로 실행한 기존 도구 명령. 맞춤 수집·파싱 프로그램 없이 수행.
+각 도메인에 대해 다음 두 명령을 실행했다. DOMAIN은 sites.csv의 도메인이다.
+시작 시각: DOMAIN.time.txt (Asia/Seoul +09:00)
+
+openssl s_client -4 -connect DOMAIN:443 -servername DOMAIN -verify_hostname DOMAIN -verify_return_error -CAfile pqc_survey_20261030/evidence/ca-bundle.pem -groups X25519MLKEM768:X25519:P-256:P-384 -showcerts <NUL >pqc_survey_20261030\evidence\direct\DOMAIN.tls.txt 2>&1
+openssl x509 -in pqc_survey_20261030/evidence/direct/DOMAIN.tls.txt -noout -text -fingerprint -sha256
+
+첫 명령은 Windows cmd.exe의 표준입력 EOF 및 원본 바이트 출력 리다이렉션을 사용했다.
+둘째 명령의 출력은 PowerShell Out-File -Encoding utf8로 DOMAIN.cert.txt에 보존했다.
+rg로 로그의 Protocol, Cipher, group, Temp Key, issuer 및 인증서 필드를 표시한 뒤 AI가 직접 판독했다.
+네이버 CA 미지정 예비 연결은 evidence/naver_pilot_without_CA.*로 별도 보존하며 본집계에서 제외한다.

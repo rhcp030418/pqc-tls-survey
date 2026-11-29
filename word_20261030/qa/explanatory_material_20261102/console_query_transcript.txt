@@ -1,0 +1,11 @@
+> rg --color never -n group:|Temp Key:|Protocol:|Verification:|Cipher is www.naver.com.tls.txt
+100:Negotiated TLS1.3 group: X25519MLKEM768
+103:Verification: OK
+106:New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+107:Protocol: TLSv1.3
+
+> rg --color never -n group:|Temp Key:|Protocol:|Verification:|Cipher is www.gov.kr.tls.txt
+116:Peer Temp Key: X25519, 253 bits
+119:Verification: OK
+122:New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+123:Protocol: TLSv1.3

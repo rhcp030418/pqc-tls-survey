@@ -1,0 +1,11 @@
+test_cipher_vintage_is_not_protocol (test_survey_tls.RegressionTests.test_cipher_vintage_is_not_protocol) ... ok
+test_failed_connection_cannot_confirm_pqc (test_survey_tls.RegressionTests.test_failed_connection_cannot_confirm_pqc) ... ok
+test_missing_group_cannot_use_tls13_as_proof (test_survey_tls.RegressionTests.test_missing_group_cannot_use_tls13_as_proof) ... ok
+test_real_hybrid (test_survey_tls.RegressionTests.test_real_hybrid) ... ok
+test_timeout_cannot_confirm_pqc (test_survey_tls.RegressionTests.test_timeout_cannot_confirm_pqc) ... ok
+test_unknown_group_is_not_classified_by_substring (test_survey_tls.RegressionTests.test_unknown_group_is_not_classified_by_substring) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.007s
+
+OK

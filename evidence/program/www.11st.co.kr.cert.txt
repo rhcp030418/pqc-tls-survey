@@ -1,0 +1,120 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            66:e9:5d:d0:81:5f:77:bd:3c:66:30:34:f1:6f:57:e2
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA OV R36
+        Validity
+            Not Before: Jul  2 00:00:00 2026 GMT
+            Not After : Jan 16 23:59:59 2027 GMT
+        Subject: C=KR, ST=Gyeonggi-do, O=Eleven Street Co.,Ltd., CN=11st.kr
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:a5:3b:f1:5e:76:2b:c7:e7:31:bd:59:99:c3:b1:
+                    ce:81:d0:d8:c4:38:1b:0a:7f:7b:0d:d0:c8:d5:de:
+                    37:67:d5:c1:06:20:a3:04:de:df:e5:bc:ea:64:71:
+                    30:ae:de:9b:cc:3e:47:59:83:21:c4:96:f7:df:07:
+                    86:2f:38:80:68:6c:f6:23:33:ae:9b:69:6e:03:43:
+                    c0:9c:ba:ef:6b:fa:00:87:4b:ab:a0:d5:88:7c:ac:
+                    54:fc:e7:52:ff:dd:f5:fb:6b:22:d9:a3:36:70:0a:
+                    26:d4:61:24:f7:16:72:7f:e2:ec:4e:0d:77:c5:00:
+                    d1:eb:2a:d7:07:22:75:f6:70:e3:cb:3c:c2:46:21:
+                    86:21:d2:6d:d1:28:ec:98:7c:fa:d2:e2:f2:16:ac:
+                    41:71:ac:47:60:28:05:70:0c:b2:4d:7e:40:6e:9b:
+                    54:63:4a:56:db:47:aa:30:b7:fc:b2:2a:36:56:8b:
+                    95:75:4a:3d:8d:fb:c1:ca:a8:3f:16:5a:7e:d6:7c:
+                    67:f0:ba:92:f9:b5:2a:79:51:2e:7c:9b:cd:0a:13:
+                    a3:01:2a:63:fb:59:bc:12:b3:5e:f7:48:a5:ff:2f:
+                    21:d0:25:bc:f2:5c:83:c9:47:86:e1:ca:cf:cf:46:
+                    0c:f7:f5:81:e6:25:e1:86:a8:ad:25:69:d3:f1:76:
+                    ae:cd
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Authority Key Identifier: 
+                E3:66:74:BB:70:68:8D:2C:5D:4E:0E:A6:4A:8F:9B:37:22:9C:82:92
+            X509v3 Subject Key Identifier: 
+                91:EB:9A:F5:D9:35:1D:0C:0C:C7:F5:F1:36:BC:D9:3F:70:C0:40:CA
+            X509v3 Key Usage: critical
+                Digital Signature, Key Encipherment
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication, TLS Web Client Authentication
+            X509v3 Certificate Policies: 
+                Policy: 1.3.6.1.4.1.6449.1.2.1.3.4
+                  CPS: https://sectigo.com/CPS
+                Policy: 2.23.140.1.2.2
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://crl.sectigo.com/SectigoPublicServerAuthenticationCAOVR36.crl
+
+            Authority Information Access: 
+                CA Issuers - URI:http://crt.sectigo.com/SectigoPublicServerAuthenticationCAOVR36.crt
+                OCSP - URI:http://ocsp.sectigo.com
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 1C:9F:68:2C:E9:FA:F0:45:69:50:F8:1B:96:8A:87:DD:
+                                DB:32:10:D8:4C:E6:C8:B2:E3:82:52:4A:C4:CF:59:9F
+                    Timestamp : Jul  2 02:05:56.436 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:44:02:20:25:13:8F:AD:21:9B:B0:DF:E3:B8:BB:E6:
+                                5D:61:00:84:46:34:00:34:08:65:D7:47:CF:3B:25:18:
+                                B7:0E:A2:CA:02:20:75:FC:DB:23:FA:09:46:47:3A:9E:
+                                B0:A2:E9:49:2A:81:9C:51:4C:E4:3C:B9:C2:25:5B:05:
+                                A3:C3:8C:10:C6:DF
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 8E:CA:47:0B:AC:DE:6A:F3:A2:06:B0:A4:7A:84:B7:46:
+                                FE:1F:C6:BF:95:3E:25:E6:9B:4E:E4:02:48:F3:C6:E8
+                    Timestamp : Jul  2 02:05:57.256 2026 GMT
+                    Extensions: 00:00:05:00:04:FD:2B:3C
+                    Signature : ecdsa-with-SHA256
+                                30:44:02:20:6B:01:DC:1A:71:C7:13:3B:34:15:5C:04:
+                                48:6C:5F:D5:FE:D1:BD:B1:32:FE:3C:DC:6E:86:2A:99:
+                                52:0E:C8:1F:02:20:0B:6C:09:8A:7D:95:A7:3B:18:D0:
+                                04:8F:F3:C1:91:96:94:56:1C:8B:C6:60:BD:58:3A:13:
+                                80:63:5C:D6:F4:BD
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 59:6E:6C:33:86:94:B2:59:72:A2:56:C8:A0:E8:DD:90:
+                                4A:76:E8:08:3D:DA:87:3B:01:08:38:28:14:3C:EE:59
+                    Timestamp : Jul  2 02:05:56.631 2026 GMT
+                    Extensions: 00:00:05:00:00:43:85:EA
+                    Signature : ecdsa-with-SHA256
+                                30:46:02:21:00:B9:76:DC:47:4D:55:9E:3E:0B:E0:FE:
+                                D7:15:15:B5:EF:2C:CA:0A:70:DC:99:32:28:6D:53:AC:
+                                37:70:9A:5B:4E:02:21:00:E2:1B:F0:DF:A8:28:7E:53:
+                                6C:08:90:96:4E:BD:0E:02:AE:65:85:0C:09:D6:68:9E:
+                                44:72:47:F0:CB:F6:99:2C
+            X509v3 Subject Alternative Name: 
+                DNS:11st.kr, DNS:*.011st.com, DNS:*.11st.co.kr, DNS:*.11st.kr, DNS:*.adoffice.11st.co.kr, DNS:*.cvc.11st.co.kr, DNS:*.m.011st.com, DNS:*.m.11st.co.kr, DNS:011st.com, DNS:11st.co.kr, DNS:br.soffice.11st.co.kr, DNS:login.br.soffice.11st.co.kr, DNS:login.partner.11st.co.kr, DNS:login.soffice.11st.co.kr
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        83:fb:43:4a:22:e2:08:c8:12:3b:e9:3c:81:13:f7:fe:da:a3:
+        ad:50:23:4b:d0:81:a5:ca:b6:67:3c:f3:ce:a8:fc:f0:5c:4f:
+        e6:73:e5:d8:6c:4f:cf:bf:6b:8a:f7:c3:c6:b4:f6:02:d0:af:
+        30:d9:7e:cb:30:0b:84:46:93:3a:6d:f5:3a:ee:5f:8d:58:96:
+        e3:e9:85:8e:03:55:4f:a5:0d:d1:31:21:10:b8:3f:93:a7:18:
+        ad:6e:a1:bf:b5:4c:76:06:94:b2:ac:8e:b4:3f:01:a4:e7:d5:
+        e1:12:b0:63:7a:5d:a3:42:39:d4:91:66:8a:f9:ec:57:c9:63:
+        b0:25:b5:f1:de:37:0f:53:e6:2c:c8:cb:69:fd:d4:ca:7e:20:
+        bc:f6:9f:3d:6c:2b:bf:bb:0c:09:80:47:40:21:ff:68:0b:c8:
+        b3:3d:51:b1:77:cc:c6:15:70:17:c5:32:c0:85:e5:4f:15:3f:
+        52:93:5a:95:d4:bd:94:70:01:9f:cb:df:5c:14:79:f6:38:c2:
+        a9:c4:12:64:b9:6f:34:61:a6:da:8b:cb:e7:9f:20:1d:07:84:
+        4d:da:08:60:75:81:5c:86:e3:1e:68:78:f6:61:94:2d:e8:2e:
+        5c:49:ad:58:d3:bd:74:00:e6:f4:c4:aa:e1:96:08:f1:c6:86:
+        5f:b4:a0:d3:a9:09:b5:a3:5f:71:f0:f6:e9:31:fc:a4:29:8e:
+        d2:89:b1:b8:5b:17:d0:75:85:bb:fd:9f:4d:93:51:8b:17:d7:
+        50:a4:2c:17:09:49:5e:06:14:85:3b:79:64:7d:15:d3:87:95:
+        72:35:f7:ef:51:bf:b2:94:d2:1e:2b:f6:05:32:18:1a:8a:8d:
+        4e:8b:2a:6f:7f:26:46:6a:3c:c9:33:02:be:8b:f8:17:b7:71:
+        bc:fd:5f:14:a4:67:14:d9:77:9b:3a:a9:53:5e:fc:4b:fc:96:
+        6e:65:b4:a7:16:0a:2f:ff:d8:24:05:d8:b1:5b:4d:bd:ef:6e:
+        0b:d0:61:b5:03:f8
+sha256 Fingerprint=E2:BA:33:76:43:34:6A:BE:5C:DC:85:3F:60:6C:E3:DD:2E:B6:12:3B:02:D9:31:77:A8:01:15:E2:72:E0:36:82

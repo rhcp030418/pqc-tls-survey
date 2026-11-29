@@ -1,0 +1,22 @@
+{
+  "method": "AI가 개별 OpenSSL 로그를 읽고 직접 전사. 자동 조사 프로그램 작성 전에 확정한 기술 필드이며 프로그램 결과를 복사하지 않음.",
+  "columns": ["domain", "protocol", "cipher", "issuer_cn", "public_key_algorithm", "public_key_bits", "public_key_curve", "certificate_signature", "group", "key_exchange", "pqc_status"],
+  "rows": [
+    ["www.kbstar.com", "TLSv1.2", "ECDHE-RSA-AES256-GCM-SHA384", "Thawte EV RSA CA G2", "rsaEncryption", 2048, "", "sha256WithRSAEncryption", "secp256r1", "ECDHE", "해당 연결에서 PQC 미사용"],
+    ["www.shinhan.com", "TLSv1.2", "ECDHE-RSA-AES256-GCM-SHA384", "Thawte TLS RSA CA G1", "rsaEncryption", 2048, "", "sha256WithRSAEncryption", "secp256r1", "ECDHE", "해당 연결에서 PQC 미사용"],
+    ["www.wooribank.com", "TLSv1.2", "ECDHE-RSA-AES256-GCM-SHA384", "GeoTrust EV RSA CA G2", "rsaEncryption", 2048, "", "sha256WithRSAEncryption", "secp256r1", "ECDHE", "해당 연결에서 PQC 미사용"],
+    ["www.gov.kr", "TLSv1.3", "TLS_AES_256_GCM_SHA384", "Thawte TLS RSA CA G1", "rsaEncryption", 2048, "", "sha256WithRSAEncryption", "X25519", "ECDHE", "해당 연결에서 PQC 미사용"],
+    ["www.hometax.go.kr", "TLSv1.2", "AES256-SHA", "Sectigo Public Server Authentication CA EV R36", "rsaEncryption", 2048, "", "sha256WithRSAEncryption", "해당 없음 (정적 RSA)", "RSA", "해당 연결에서 PQC 미사용"],
+    ["www.korea.kr", "TLSv1.3", "TLS_AES_256_GCM_SHA384", "Thawte TLS RSA CA G1", "rsaEncryption", 2048, "", "sha256WithRSAEncryption", "X25519", "ECDHE", "해당 연결에서 PQC 미사용"],
+    ["www.naver.com", "TLSv1.3", "TLS_AES_256_GCM_SHA384", "DigiCert Global G2 TLS RSA SHA256 2020 CA1", "id-ecPublicKey", 256, "prime256v1", "sha256WithRSAEncryption", "X25519MLKEM768", "X25519 + ML-KEM-768", "적용 확인"],
+    ["www.daum.net", "TLSv1.3", "TLS_AES_256_GCM_SHA384", "Thawte TLS RSA CA G1", "rsaEncryption", 2048, "", "sha256WithRSAEncryption", "X25519", "ECDHE", "해당 연결에서 PQC 미사용"],
+    ["www.nate.com", "TLSv1.2", "ECDHE-RSA-AES128-GCM-SHA256", "GlobalSign GCC R6 AlphaSSL CA 2025", "rsaEncryption", 2048, "", "sha256WithRSAEncryption", "X25519", "ECDHE", "해당 연결에서 PQC 미사용"],
+    ["www.coupang.com", "TLSv1.3", "TLS_AES_256_GCM_SHA384", "DigiCert Global G2 TLS RSA SHA256 2020 CA1", "rsaEncryption", 2048, "", "sha256WithRSAEncryption", "X25519MLKEM768", "X25519 + ML-KEM-768", "적용 확인"],
+    ["www.11st.co.kr", "TLSv1.3", "TLS_AES_256_GCM_SHA384", "Sectigo Public Server Authentication CA OV R36", "rsaEncryption", 2048, "", "sha256WithRSAEncryption", "X25519MLKEM768", "X25519 + ML-KEM-768", "적용 확인"],
+    ["www.gmarket.co.kr", "TLSv1.3", "TLS_AES_256_GCM_SHA384", "WE1", "id-ecPublicKey", 256, "prime256v1", "ecdsa-with-SHA256", "X25519MLKEM768", "X25519 + ML-KEM-768", "적용 확인"]
+  ],
+  "notes": {
+    "www.hometax.go.kr": "Protocol: TLSv1.2를 사용. New, SSLv3는 협상 버전으로 해석하지 않음. AES256-SHA의 Kx=RSA는 별도 openssl ciphers 출력으로 대조. 협상 그룹은 정적 RSA이므로 해당 없음.",
+    "all": "확인한 것은 각 대표 도메인의 TCP 443 IPv4 한 연결. 전체 지원 그룹/스위트, 다른 IP/시점, IPv6, QUIC, 로그인 후 별도 도메인, 전체 사이트의 PQC 미지원 여부는 확인 불가. 인증서 항목은 리프 인증서 기준. prime256v1은 secp256r1과 같은 곡선."
+  }
+}

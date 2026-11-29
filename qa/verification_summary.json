@@ -1,0 +1,25 @@
+{
+  "direct_sites": 12,
+  "program_sites": 12,
+  "compared_fields_per_site": 10,
+  "field_comparisons": 120,
+  "matching_fields": 120,
+  "ip_differences": [
+    "www.naver.com",
+    "www.coupang.com",
+    "www.gmarket.co.kr"
+  ],
+  "certificate_differences": [],
+  "pqc_counts": {
+    "해당 연결에서 PQC 미사용": 8,
+    "적용 확인": 4
+  },
+  "tls_counts": {
+    "TLSv1.2": 5,
+    "TLSv1.3": 7
+  },
+  "initial_program_technical_fields_match_final": true,
+  "all_24_primary_leaf_certificates_decoded_independently": true,
+  "all_12_program_log_hashes_match": true,
+  "audit_completed_at": "2026-11-22T06:29:33.733474+09:00"
+}

@@ -1,0 +1,79 @@
+{
+  "source_docx": "PQC_실측비교_보고서_문체교정본.docx",
+  "source_sha256": "199c103aa2f2326a4d9aaaeccc86c570e943c0b906fc24fa3ae7f45a824e5814",
+  "issuer_fields": {
+    "F1": [
+      "DigiCert Inc",
+      "Thawte EV RSA CA G2"
+    ],
+    "F2": [
+      "DigiCert Inc",
+      "Thawte TLS RSA CA G1"
+    ],
+    "F3": [
+      "DigiCert Inc",
+      "GeoTrust EV RSA CA G2"
+    ],
+    "G1": [
+      "DigiCert Inc",
+      "Thawte TLS RSA CA G1"
+    ],
+    "G2": [
+      "Sectigo Limited",
+      "Sectigo Public Server Authentication CA EV R36"
+    ],
+    "G3": [
+      "DigiCert Inc",
+      "Thawte TLS RSA CA G1"
+    ],
+    "P1": [
+      "DigiCert Inc",
+      "DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+    ],
+    "P2": [
+      "DigiCert Inc",
+      "Thawte TLS RSA CA G1"
+    ],
+    "P3": [
+      "GlobalSign nv-sa",
+      "GlobalSign GCC R6 AlphaSSL CA 2025"
+    ],
+    "E1": [
+      "DigiCert Inc",
+      "DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+    ],
+    "E2": [
+      "Sectigo Limited",
+      "Sectigo Public Server Authentication CA OV R36"
+    ],
+    "E3": [
+      "Google Trust Services",
+      "WE1"
+    ]
+  },
+  "groups": {
+    "ecdhe": [
+      "KB국민은행",
+      "신한은행",
+      "우리은행",
+      "네이트"
+    ],
+    "x25519": [
+      "정부24",
+      "대한민국 정책브리핑",
+      "다음"
+    ],
+    "rsa": [
+      "국세청 홈택스"
+    ],
+    "hybrid": [
+      "네이버",
+      "쿠팡",
+      "11번가",
+      "G마켓"
+    ]
+  },
+  "reference": "https://www.rfc-editor.org/rfc/rfc9325.txt",
+  "reference_checked_kst": "2026-11-09",
+  "reference_sha256": "e3475381d056bde1eed65252954cce68250168454387f6799b38660806f215bc"
+}

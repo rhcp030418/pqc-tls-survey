@@ -1,0 +1,10 @@
+OpenSSL 3.6.0 1 Oct 2025 (Library: OpenSSL 3.6.0 1 Oct 2025)
+built on: Tue Oct  7 20:00:18 2025 UTC
+platform: mingw64
+options:  bn(64,64)
+compiler: gcc -m64 -Wall -O3 -DL_ENDIAN -DOPENSSL_PIC -DUNICODE -D_UNICODE -DWIN32_LEAN_AND_MEAN -D_MT -DOPENSSL_BUILDING_OPENSSL -DZLIB -DZLIB_SHARED -DNDEBUG -DOPENSSLBIN="\\"/ucrt64/bin\\""
+OPENSSLDIR: "/ucrt64/etc/ssl"
+ENGINESDIR: "/ucrt64/lib/engines-3"
+MODULESDIR: "/ucrt64/lib/ossl-modules"
+Seeding source: os-specific
+CPUINFO: OPENSSL_ia32cap=0xfed8320b078bffff:0x00405fc6f1bf97a9:0x0000002000000010:0x0000000000000000:0x0000000000000000

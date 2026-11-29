@@ -1,0 +1,8 @@
+Connecting to 116.67.103.140
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: AES256-SHA
+Peer certificate: serialNumber=102-83-01521, jurisdictionC=KR, businessCategory=Government Entity, C=KR, ST=Sejong, O=National Tax Service, CN=www.hometax.go.kr
+Verification: OK
+Verified peername: www.hometax.go.kr
+DONE

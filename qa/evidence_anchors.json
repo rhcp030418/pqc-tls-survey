@@ -1,0 +1,754 @@
+[
+  {
+    "method": "direct",
+    "domain": "www.kbstar.com",
+    "field": "protocol",
+    "file": "evidence/direct/www.kbstar.com.tls.txt",
+    "line": 105,
+    "excerpt": "Protocol: TLSv1.2"
+  },
+  {
+    "method": "direct",
+    "domain": "www.kbstar.com",
+    "field": "cipher",
+    "file": "evidence/direct/www.kbstar.com.tls.txt",
+    "line": 104,
+    "excerpt": "New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384"
+  },
+  {
+    "method": "direct",
+    "domain": "www.kbstar.com",
+    "field": "validation",
+    "file": "evidence/direct/www.kbstar.com.tls.txt",
+    "line": 101,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "direct",
+    "domain": "www.kbstar.com",
+    "field": "group",
+    "file": "evidence/direct/www.kbstar.com.tls.txt",
+    "line": 98,
+    "excerpt": "Peer Temp Key: ECDH, prime256v1, 256 bits"
+  },
+  {
+    "method": "program",
+    "domain": "www.kbstar.com",
+    "field": "protocol",
+    "file": "evidence/program_final/www.kbstar.com.tls.txt",
+    "line": 105,
+    "excerpt": "Protocol: TLSv1.2"
+  },
+  {
+    "method": "program",
+    "domain": "www.kbstar.com",
+    "field": "cipher",
+    "file": "evidence/program_final/www.kbstar.com.tls.txt",
+    "line": 104,
+    "excerpt": "New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384"
+  },
+  {
+    "method": "program",
+    "domain": "www.kbstar.com",
+    "field": "validation",
+    "file": "evidence/program_final/www.kbstar.com.tls.txt",
+    "line": 101,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "program",
+    "domain": "www.kbstar.com",
+    "field": "group",
+    "file": "evidence/program_final/www.kbstar.com.tls.txt",
+    "line": 98,
+    "excerpt": "Peer Temp Key: ECDH, prime256v1, 256 bits"
+  },
+  {
+    "method": "direct",
+    "domain": "www.shinhan.com",
+    "field": "protocol",
+    "file": "evidence/direct/www.shinhan.com.tls.txt",
+    "line": 124,
+    "excerpt": "Protocol: TLSv1.2"
+  },
+  {
+    "method": "direct",
+    "domain": "www.shinhan.com",
+    "field": "cipher",
+    "file": "evidence/direct/www.shinhan.com.tls.txt",
+    "line": 123,
+    "excerpt": "New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384"
+  },
+  {
+    "method": "direct",
+    "domain": "www.shinhan.com",
+    "field": "validation",
+    "file": "evidence/direct/www.shinhan.com.tls.txt",
+    "line": 120,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "direct",
+    "domain": "www.shinhan.com",
+    "field": "group",
+    "file": "evidence/direct/www.shinhan.com.tls.txt",
+    "line": 117,
+    "excerpt": "Peer Temp Key: ECDH, prime256v1, 256 bits"
+  },
+  {
+    "method": "program",
+    "domain": "www.shinhan.com",
+    "field": "protocol",
+    "file": "evidence/program_final/www.shinhan.com.tls.txt",
+    "line": 124,
+    "excerpt": "Protocol: TLSv1.2"
+  },
+  {
+    "method": "program",
+    "domain": "www.shinhan.com",
+    "field": "cipher",
+    "file": "evidence/program_final/www.shinhan.com.tls.txt",
+    "line": 123,
+    "excerpt": "New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384"
+  },
+  {
+    "method": "program",
+    "domain": "www.shinhan.com",
+    "field": "validation",
+    "file": "evidence/program_final/www.shinhan.com.tls.txt",
+    "line": 120,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "program",
+    "domain": "www.shinhan.com",
+    "field": "group",
+    "file": "evidence/program_final/www.shinhan.com.tls.txt",
+    "line": 117,
+    "excerpt": "Peer Temp Key: ECDH, prime256v1, 256 bits"
+  },
+  {
+    "method": "direct",
+    "domain": "www.wooribank.com",
+    "field": "protocol",
+    "file": "evidence/direct/www.wooribank.com.tls.txt",
+    "line": 104,
+    "excerpt": "Protocol: TLSv1.2"
+  },
+  {
+    "method": "direct",
+    "domain": "www.wooribank.com",
+    "field": "cipher",
+    "file": "evidence/direct/www.wooribank.com.tls.txt",
+    "line": 103,
+    "excerpt": "New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384"
+  },
+  {
+    "method": "direct",
+    "domain": "www.wooribank.com",
+    "field": "validation",
+    "file": "evidence/direct/www.wooribank.com.tls.txt",
+    "line": 100,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "direct",
+    "domain": "www.wooribank.com",
+    "field": "group",
+    "file": "evidence/direct/www.wooribank.com.tls.txt",
+    "line": 97,
+    "excerpt": "Peer Temp Key: ECDH, prime256v1, 256 bits"
+  },
+  {
+    "method": "program",
+    "domain": "www.wooribank.com",
+    "field": "protocol",
+    "file": "evidence/program_final/www.wooribank.com.tls.txt",
+    "line": 104,
+    "excerpt": "Protocol: TLSv1.2"
+  },
+  {
+    "method": "program",
+    "domain": "www.wooribank.com",
+    "field": "cipher",
+    "file": "evidence/program_final/www.wooribank.com.tls.txt",
+    "line": 103,
+    "excerpt": "New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384"
+  },
+  {
+    "method": "program",
+    "domain": "www.wooribank.com",
+    "field": "validation",
+    "file": "evidence/program_final/www.wooribank.com.tls.txt",
+    "line": 100,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "program",
+    "domain": "www.wooribank.com",
+    "field": "group",
+    "file": "evidence/program_final/www.wooribank.com.tls.txt",
+    "line": 97,
+    "excerpt": "Peer Temp Key: ECDH, prime256v1, 256 bits"
+  },
+  {
+    "method": "direct",
+    "domain": "www.gov.kr",
+    "field": "protocol",
+    "file": "evidence/direct/www.gov.kr.tls.txt",
+    "line": 123,
+    "excerpt": "Protocol: TLSv1.3"
+  },
+  {
+    "method": "direct",
+    "domain": "www.gov.kr",
+    "field": "cipher",
+    "file": "evidence/direct/www.gov.kr.tls.txt",
+    "line": 122,
+    "excerpt": "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+  },
+  {
+    "method": "direct",
+    "domain": "www.gov.kr",
+    "field": "validation",
+    "file": "evidence/direct/www.gov.kr.tls.txt",
+    "line": 119,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "direct",
+    "domain": "www.gov.kr",
+    "field": "group",
+    "file": "evidence/direct/www.gov.kr.tls.txt",
+    "line": 116,
+    "excerpt": "Peer Temp Key: X25519, 253 bits"
+  },
+  {
+    "method": "program",
+    "domain": "www.gov.kr",
+    "field": "protocol",
+    "file": "evidence/program_final/www.gov.kr.tls.txt",
+    "line": 123,
+    "excerpt": "Protocol: TLSv1.3"
+  },
+  {
+    "method": "program",
+    "domain": "www.gov.kr",
+    "field": "cipher",
+    "file": "evidence/program_final/www.gov.kr.tls.txt",
+    "line": 122,
+    "excerpt": "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+  },
+  {
+    "method": "program",
+    "domain": "www.gov.kr",
+    "field": "validation",
+    "file": "evidence/program_final/www.gov.kr.tls.txt",
+    "line": 119,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "program",
+    "domain": "www.gov.kr",
+    "field": "group",
+    "file": "evidence/program_final/www.gov.kr.tls.txt",
+    "line": 116,
+    "excerpt": "Peer Temp Key: X25519, 253 bits"
+  },
+  {
+    "method": "direct",
+    "domain": "www.hometax.go.kr",
+    "field": "protocol",
+    "file": "evidence/direct/www.hometax.go.kr.tls.txt",
+    "line": 263,
+    "excerpt": "Protocol: TLSv1.2"
+  },
+  {
+    "method": "direct",
+    "domain": "www.hometax.go.kr",
+    "field": "cipher",
+    "file": "evidence/direct/www.hometax.go.kr.tls.txt",
+    "line": 262,
+    "excerpt": "New, SSLv3, Cipher is AES256-SHA"
+  },
+  {
+    "method": "direct",
+    "domain": "www.hometax.go.kr",
+    "field": "validation",
+    "file": "evidence/direct/www.hometax.go.kr.tls.txt",
+    "line": 259,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "program",
+    "domain": "www.hometax.go.kr",
+    "field": "protocol",
+    "file": "evidence/program_final/www.hometax.go.kr.tls.txt",
+    "line": 263,
+    "excerpt": "Protocol: TLSv1.2"
+  },
+  {
+    "method": "program",
+    "domain": "www.hometax.go.kr",
+    "field": "cipher",
+    "file": "evidence/program_final/www.hometax.go.kr.tls.txt",
+    "line": 262,
+    "excerpt": "New, SSLv3, Cipher is AES256-SHA"
+  },
+  {
+    "method": "program",
+    "domain": "www.hometax.go.kr",
+    "field": "validation",
+    "file": "evidence/program_final/www.hometax.go.kr.tls.txt",
+    "line": 259,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "direct",
+    "domain": "www.korea.kr",
+    "field": "protocol",
+    "file": "evidence/direct/www.korea.kr.tls.txt",
+    "line": 123,
+    "excerpt": "Protocol: TLSv1.3"
+  },
+  {
+    "method": "direct",
+    "domain": "www.korea.kr",
+    "field": "cipher",
+    "file": "evidence/direct/www.korea.kr.tls.txt",
+    "line": 122,
+    "excerpt": "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+  },
+  {
+    "method": "direct",
+    "domain": "www.korea.kr",
+    "field": "validation",
+    "file": "evidence/direct/www.korea.kr.tls.txt",
+    "line": 119,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "direct",
+    "domain": "www.korea.kr",
+    "field": "group",
+    "file": "evidence/direct/www.korea.kr.tls.txt",
+    "line": 116,
+    "excerpt": "Peer Temp Key: X25519, 253 bits"
+  },
+  {
+    "method": "program",
+    "domain": "www.korea.kr",
+    "field": "protocol",
+    "file": "evidence/program_final/www.korea.kr.tls.txt",
+    "line": 123,
+    "excerpt": "Protocol: TLSv1.3"
+  },
+  {
+    "method": "program",
+    "domain": "www.korea.kr",
+    "field": "cipher",
+    "file": "evidence/program_final/www.korea.kr.tls.txt",
+    "line": 122,
+    "excerpt": "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+  },
+  {
+    "method": "program",
+    "domain": "www.korea.kr",
+    "field": "validation",
+    "file": "evidence/program_final/www.korea.kr.tls.txt",
+    "line": 119,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "program",
+    "domain": "www.korea.kr",
+    "field": "group",
+    "file": "evidence/program_final/www.korea.kr.tls.txt",
+    "line": 116,
+    "excerpt": "Peer Temp Key: X25519, 253 bits"
+  },
+  {
+    "method": "direct",
+    "domain": "www.naver.com",
+    "field": "protocol",
+    "file": "evidence/direct/www.naver.com.tls.txt",
+    "line": 107,
+    "excerpt": "Protocol: TLSv1.3"
+  },
+  {
+    "method": "direct",
+    "domain": "www.naver.com",
+    "field": "cipher",
+    "file": "evidence/direct/www.naver.com.tls.txt",
+    "line": 106,
+    "excerpt": "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+  },
+  {
+    "method": "direct",
+    "domain": "www.naver.com",
+    "field": "validation",
+    "file": "evidence/direct/www.naver.com.tls.txt",
+    "line": 103,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "direct",
+    "domain": "www.naver.com",
+    "field": "group",
+    "file": "evidence/direct/www.naver.com.tls.txt",
+    "line": 100,
+    "excerpt": "Negotiated TLS1.3 group: X25519MLKEM768"
+  },
+  {
+    "method": "program",
+    "domain": "www.naver.com",
+    "field": "protocol",
+    "file": "evidence/program_final/www.naver.com.tls.txt",
+    "line": 107,
+    "excerpt": "Protocol: TLSv1.3"
+  },
+  {
+    "method": "program",
+    "domain": "www.naver.com",
+    "field": "cipher",
+    "file": "evidence/program_final/www.naver.com.tls.txt",
+    "line": 106,
+    "excerpt": "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+  },
+  {
+    "method": "program",
+    "domain": "www.naver.com",
+    "field": "validation",
+    "file": "evidence/program_final/www.naver.com.tls.txt",
+    "line": 103,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "program",
+    "domain": "www.naver.com",
+    "field": "group",
+    "file": "evidence/program_final/www.naver.com.tls.txt",
+    "line": 100,
+    "excerpt": "Negotiated TLS1.3 group: X25519MLKEM768"
+  },
+  {
+    "method": "direct",
+    "domain": "www.daum.net",
+    "field": "protocol",
+    "file": "evidence/direct/www.daum.net.tls.txt",
+    "line": 123,
+    "excerpt": "Protocol: TLSv1.3"
+  },
+  {
+    "method": "direct",
+    "domain": "www.daum.net",
+    "field": "cipher",
+    "file": "evidence/direct/www.daum.net.tls.txt",
+    "line": 122,
+    "excerpt": "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+  },
+  {
+    "method": "direct",
+    "domain": "www.daum.net",
+    "field": "validation",
+    "file": "evidence/direct/www.daum.net.tls.txt",
+    "line": 119,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "direct",
+    "domain": "www.daum.net",
+    "field": "group",
+    "file": "evidence/direct/www.daum.net.tls.txt",
+    "line": 116,
+    "excerpt": "Peer Temp Key: X25519, 253 bits"
+  },
+  {
+    "method": "program",
+    "domain": "www.daum.net",
+    "field": "protocol",
+    "file": "evidence/program_final/www.daum.net.tls.txt",
+    "line": 123,
+    "excerpt": "Protocol: TLSv1.3"
+  },
+  {
+    "method": "program",
+    "domain": "www.daum.net",
+    "field": "cipher",
+    "file": "evidence/program_final/www.daum.net.tls.txt",
+    "line": 122,
+    "excerpt": "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+  },
+  {
+    "method": "program",
+    "domain": "www.daum.net",
+    "field": "validation",
+    "file": "evidence/program_final/www.daum.net.tls.txt",
+    "line": 119,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "program",
+    "domain": "www.daum.net",
+    "field": "group",
+    "file": "evidence/program_final/www.daum.net.tls.txt",
+    "line": 116,
+    "excerpt": "Peer Temp Key: X25519, 253 bits"
+  },
+  {
+    "method": "direct",
+    "domain": "www.nate.com",
+    "field": "protocol",
+    "file": "evidence/direct/www.nate.com.tls.txt",
+    "line": 162,
+    "excerpt": "Protocol: TLSv1.2"
+  },
+  {
+    "method": "direct",
+    "domain": "www.nate.com",
+    "field": "cipher",
+    "file": "evidence/direct/www.nate.com.tls.txt",
+    "line": 161,
+    "excerpt": "New, TLSv1.2, Cipher is ECDHE-RSA-AES128-GCM-SHA256"
+  },
+  {
+    "method": "direct",
+    "domain": "www.nate.com",
+    "field": "validation",
+    "file": "evidence/direct/www.nate.com.tls.txt",
+    "line": 158,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "direct",
+    "domain": "www.nate.com",
+    "field": "group",
+    "file": "evidence/direct/www.nate.com.tls.txt",
+    "line": 155,
+    "excerpt": "Peer Temp Key: X25519, 253 bits"
+  },
+  {
+    "method": "program",
+    "domain": "www.nate.com",
+    "field": "protocol",
+    "file": "evidence/program_final/www.nate.com.tls.txt",
+    "line": 162,
+    "excerpt": "Protocol: TLSv1.2"
+  },
+  {
+    "method": "program",
+    "domain": "www.nate.com",
+    "field": "cipher",
+    "file": "evidence/program_final/www.nate.com.tls.txt",
+    "line": 161,
+    "excerpt": "New, TLSv1.2, Cipher is ECDHE-RSA-AES128-GCM-SHA256"
+  },
+  {
+    "method": "program",
+    "domain": "www.nate.com",
+    "field": "validation",
+    "file": "evidence/program_final/www.nate.com.tls.txt",
+    "line": 158,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "program",
+    "domain": "www.nate.com",
+    "field": "group",
+    "file": "evidence/program_final/www.nate.com.tls.txt",
+    "line": 155,
+    "excerpt": "Peer Temp Key: X25519, 253 bits"
+  },
+  {
+    "method": "direct",
+    "domain": "www.coupang.com",
+    "field": "protocol",
+    "file": "evidence/direct/www.coupang.com.tls.txt",
+    "line": 101,
+    "excerpt": "Protocol: TLSv1.3"
+  },
+  {
+    "method": "direct",
+    "domain": "www.coupang.com",
+    "field": "cipher",
+    "file": "evidence/direct/www.coupang.com.tls.txt",
+    "line": 100,
+    "excerpt": "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+  },
+  {
+    "method": "direct",
+    "domain": "www.coupang.com",
+    "field": "validation",
+    "file": "evidence/direct/www.coupang.com.tls.txt",
+    "line": 97,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "direct",
+    "domain": "www.coupang.com",
+    "field": "group",
+    "file": "evidence/direct/www.coupang.com.tls.txt",
+    "line": 94,
+    "excerpt": "Negotiated TLS1.3 group: X25519MLKEM768"
+  },
+  {
+    "method": "program",
+    "domain": "www.coupang.com",
+    "field": "protocol",
+    "file": "evidence/program_final/www.coupang.com.tls.txt",
+    "line": 101,
+    "excerpt": "Protocol: TLSv1.3"
+  },
+  {
+    "method": "program",
+    "domain": "www.coupang.com",
+    "field": "cipher",
+    "file": "evidence/program_final/www.coupang.com.tls.txt",
+    "line": 100,
+    "excerpt": "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+  },
+  {
+    "method": "program",
+    "domain": "www.coupang.com",
+    "field": "validation",
+    "file": "evidence/program_final/www.coupang.com.tls.txt",
+    "line": 97,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "program",
+    "domain": "www.coupang.com",
+    "field": "group",
+    "file": "evidence/program_final/www.coupang.com.tls.txt",
+    "line": 94,
+    "excerpt": "Negotiated TLS1.3 group: X25519MLKEM768"
+  },
+  {
+    "method": "direct",
+    "domain": "www.11st.co.kr",
+    "field": "protocol",
+    "file": "evidence/direct/www.11st.co.kr.tls.txt",
+    "line": 157,
+    "excerpt": "Protocol: TLSv1.3"
+  },
+  {
+    "method": "direct",
+    "domain": "www.11st.co.kr",
+    "field": "cipher",
+    "file": "evidence/direct/www.11st.co.kr.tls.txt",
+    "line": 156,
+    "excerpt": "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+  },
+  {
+    "method": "direct",
+    "domain": "www.11st.co.kr",
+    "field": "validation",
+    "file": "evidence/direct/www.11st.co.kr.tls.txt",
+    "line": 153,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "direct",
+    "domain": "www.11st.co.kr",
+    "field": "group",
+    "file": "evidence/direct/www.11st.co.kr.tls.txt",
+    "line": 150,
+    "excerpt": "Negotiated TLS1.3 group: X25519MLKEM768"
+  },
+  {
+    "method": "program",
+    "domain": "www.11st.co.kr",
+    "field": "protocol",
+    "file": "evidence/program_final/www.11st.co.kr.tls.txt",
+    "line": 157,
+    "excerpt": "Protocol: TLSv1.3"
+  },
+  {
+    "method": "program",
+    "domain": "www.11st.co.kr",
+    "field": "cipher",
+    "file": "evidence/program_final/www.11st.co.kr.tls.txt",
+    "line": 156,
+    "excerpt": "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+  },
+  {
+    "method": "program",
+    "domain": "www.11st.co.kr",
+    "field": "validation",
+    "file": "evidence/program_final/www.11st.co.kr.tls.txt",
+    "line": 153,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "program",
+    "domain": "www.11st.co.kr",
+    "field": "group",
+    "file": "evidence/program_final/www.11st.co.kr.tls.txt",
+    "line": 150,
+    "excerpt": "Negotiated TLS1.3 group: X25519MLKEM768"
+  },
+  {
+    "method": "direct",
+    "domain": "www.gmarket.co.kr",
+    "field": "protocol",
+    "file": "evidence/direct/www.gmarket.co.kr.tls.txt",
+    "line": 97,
+    "excerpt": "Protocol: TLSv1.3"
+  },
+  {
+    "method": "direct",
+    "domain": "www.gmarket.co.kr",
+    "field": "cipher",
+    "file": "evidence/direct/www.gmarket.co.kr.tls.txt",
+    "line": 96,
+    "excerpt": "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+  },
+  {
+    "method": "direct",
+    "domain": "www.gmarket.co.kr",
+    "field": "validation",
+    "file": "evidence/direct/www.gmarket.co.kr.tls.txt",
+    "line": 93,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "direct",
+    "domain": "www.gmarket.co.kr",
+    "field": "group",
+    "file": "evidence/direct/www.gmarket.co.kr.tls.txt",
+    "line": 90,
+    "excerpt": "Negotiated TLS1.3 group: X25519MLKEM768"
+  },
+  {
+    "method": "program",
+    "domain": "www.gmarket.co.kr",
+    "field": "protocol",
+    "file": "evidence/program_final/www.gmarket.co.kr.tls.txt",
+    "line": 97,
+    "excerpt": "Protocol: TLSv1.3"
+  },
+  {
+    "method": "program",
+    "domain": "www.gmarket.co.kr",
+    "field": "cipher",
+    "file": "evidence/program_final/www.gmarket.co.kr.tls.txt",
+    "line": 96,
+    "excerpt": "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+  },
+  {
+    "method": "program",
+    "domain": "www.gmarket.co.kr",
+    "field": "validation",
+    "file": "evidence/program_final/www.gmarket.co.kr.tls.txt",
+    "line": 93,
+    "excerpt": "Verification: OK"
+  },
+  {
+    "method": "program",
+    "domain": "www.gmarket.co.kr",
+    "field": "group",
+    "file": "evidence/program_final/www.gmarket.co.kr.tls.txt",
+    "line": 90,
+    "excerpt": "Negotiated TLS1.3 group: X25519MLKEM768"
+  }
+]

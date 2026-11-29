@@ -1,0 +1,16 @@
+{
+  "pages": 30,
+  "tables": 23,
+  "page_refs": 62,
+  "source_connections_rechecked": 24,
+  "issuer_pairs_rechecked": 12,
+  "types": {
+    "ecdhe": 4,
+    "x25519": 3,
+    "rsa": 1,
+    "hybrid": 4
+  },
+  "chapters_checked": 7,
+  "AI_error_example_reproduced": true,
+  "original_code_and_logs_unchanged": true
+}

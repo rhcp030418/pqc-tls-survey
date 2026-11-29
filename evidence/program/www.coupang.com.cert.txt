@@ -1,0 +1,115 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            03:fb:be:75:cd:86:74:f2:29:9e:39:fa:3a:6a:22:e4
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1
+        Validity
+            Not Before: Dec  4 00:00:00 2025 GMT
+            Not After : Dec  3 23:59:59 2026 GMT
+        Subject: C=KR, ST=Seoul, L=Songpa District, O=Coupang Corporation, CN=*.coupang.com
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:c7:67:4b:15:98:8b:8c:0e:3a:9a:1d:e7:87:8a:
+                    f4:f3:c1:0d:fe:2f:1b:ac:65:11:92:ef:f8:6e:c3:
+                    52:66:55:b3:49:75:e9:29:04:3a:30:25:54:c0:05:
+                    8d:2d:a2:7a:51:e5:a5:16:ac:0c:d9:b9:3c:69:b6:
+                    f2:76:c0:b3:e5:91:a3:ab:26:e3:05:7a:25:f6:a0:
+                    82:d8:30:93:1c:10:73:2a:c1:af:c8:2a:ff:54:dd:
+                    d1:16:9a:02:1f:e2:4b:bb:df:f0:31:20:16:ae:c8:
+                    a3:5f:d4:1b:63:37:75:b3:18:a8:db:ba:d9:3a:20:
+                    e1:7e:3f:42:bf:c5:e4:7a:c4:fe:13:52:e2:72:71:
+                    9e:a9:d6:95:02:4e:7e:2e:aa:fe:b5:ad:76:c2:2b:
+                    0d:60:1f:cd:a2:1d:b7:94:04:53:dc:fa:b0:9f:52:
+                    09:91:6e:76:ca:0d:fd:75:97:c6:82:a4:77:78:25:
+                    b0:4c:a4:98:d1:be:5e:d1:92:7f:df:be:47:34:e1:
+                    7b:72:f6:69:8a:6c:4b:de:30:1a:2a:54:83:3a:f7:
+                    72:78:aa:26:a6:09:a2:21:1c:ef:6b:50:36:30:d3:
+                    75:aa:98:8d:13:7d:55:2f:a5:6f:61:ee:1d:2a:54:
+                    80:ed:bb:a3:13:27:aa:3e:f3:5d:94:57:63:16:95:
+                    75:69
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Authority Key Identifier: 
+                74:85:80:C0:66:C7:DF:37:DE:CF:BD:29:37:AA:03:1D:BE:ED:CD:17
+            X509v3 Subject Key Identifier: 
+                EE:18:E9:31:5C:9E:10:E9:DF:02:D4:F4:77:10:45:14:74:9A:2E:37
+            X509v3 Subject Alternative Name: 
+                DNS:*.coupang.com, DNS:coupang.com
+            X509v3 Certificate Policies: 
+                Policy: 2.23.140.1.2.2
+                  CPS: http://www.digicert.com/CPS
+            X509v3 Key Usage: critical
+                Digital Signature, Key Encipherment
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crl
+
+                Full Name:
+                  URI:http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crl
+
+            Authority Information Access: 
+                OCSP - URI:http://ocsp.digicert.com
+                CA Issuers - URI:http://cacerts.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crt
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : D8:09:55:3B:94:4F:7A:FF:C8:16:19:6F:94:4F:85:AB:
+                                B0:F8:FC:5E:87:55:26:0F:15:D1:2E:72:BB:45:4B:14
+                    Timestamp : Dec  4 05:44:32.437 2025 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:46:02:21:00:ED:E1:EA:99:63:57:13:F3:DF:0A:45:
+                                BF:83:50:01:4D:45:40:03:A6:15:5C:22:AE:12:3F:30:
+                                2F:2E:84:27:0A:02:21:00:F3:AB:EC:5A:E3:D9:A3:78:
+                                A1:3F:4F:5C:F4:56:35:8C:9C:5D:52:28:1B:33:32:CA:
+                                3F:6B:AA:62:AC:DF:0F:AA
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : C8:A3:C4:7F:C7:B3:AD:B9:35:6B:01:3F:6A:7A:12:6D:
+                                E3:3A:4E:43:A5:C6:46:F9:97:AD:39:75:99:1D:CF:9A
+                    Timestamp : Dec  4 05:44:32.406 2025 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:46:02:21:00:BB:03:7C:E1:D3:D4:BF:A3:F6:59:71:
+                                BF:52:C7:43:5E:FA:10:0A:DC:90:44:6B:F7:46:21:8F:
+                                A3:4A:06:58:BB:02:21:00:AC:31:6E:E7:C9:87:6F:B5:
+                                E7:9F:20:B8:3C:AC:02:30:60:43:12:7A:8B:7C:E3:CD:
+                                3E:1B:7E:99:07:E2:A2:F1
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : C2:31:7E:57:45:19:A3:45:EE:7F:38:DE:B2:90:41:EB:
+                                C7:C2:21:5A:22:BF:7F:D5:B5:AD:76:9A:D9:0E:52:CD
+                    Timestamp : Dec  4 05:44:32.452 2025 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:20:78:E0:58:86:05:5A:E7:DD:A4:1A:62:81:
+                                CF:1A:87:9E:E4:59:AB:51:9A:75:AE:68:17:5D:33:6B:
+                                27:3D:2E:10:02:21:00:F8:B8:79:0C:00:AA:F0:0E:FC:
+                                66:F0:71:70:5F:15:C5:8B:C7:28:A1:FB:BB:F1:34:71:
+                                E9:A4:89:B0:DE:08:29
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        08:c8:64:11:23:4e:f4:a9:4b:90:73:72:f2:c3:ea:f4:4b:b6:
+        94:17:2e:5d:3a:d0:2a:08:70:e6:5e:c4:83:d7:be:8a:2a:2c:
+        0b:86:19:fe:8e:ad:6d:11:ac:8b:2c:e3:34:01:f1:03:9c:50:
+        00:1a:30:95:6f:b3:5a:c5:d1:17:ff:53:7e:53:ad:62:fe:d3:
+        46:20:7c:e2:ce:10:ba:1f:c1:61:16:5a:7d:f6:09:bd:d1:05:
+        4e:85:4a:4e:3c:e0:4e:f4:02:4b:94:ac:bd:6b:69:17:c2:cf:
+        eb:45:19:b6:29:cd:35:4c:c5:2d:bb:79:1d:7b:df:f7:ec:f2:
+        f8:82:0a:11:cd:be:0f:02:9a:2a:1d:d3:d9:ee:06:40:7e:ea:
+        2b:13:bc:7b:1f:11:63:fa:ca:ec:cf:30:1f:29:e5:00:2c:5b:
+        8e:16:80:31:60:6f:df:a6:ef:c0:26:8f:ad:12:cf:5e:61:fa:
+        6b:26:dc:21:b2:ac:1f:bc:34:6c:8a:32:aa:6f:74:ec:3c:3b:
+        99:c4:02:a5:4c:17:15:9c:fd:25:13:bf:fe:f1:b0:2a:fd:04:
+        89:8e:ff:6c:e6:6a:d9:57:0e:81:9d:66:f8:a1:4d:f5:9c:05:
+        05:da:7f:e0:97:4c:d9:6d:02:e3:5c:09:60:eb:a9:a5:40:54:
+        d6:53:b3:39
+sha256 Fingerprint=83:BB:B2:96:13:17:4F:19:1D:DA:5F:EA:69:99:E9:D0:4B:E4:61:12:D7:F8:B0:09:2D:80:D6:AA:4C:8A:8C:8A

@@ -1,0 +1,112 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            09:d1:57:82:95:d2:f9:d3:91:89:61:4b:a0:ad:1f:7a
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=US, O=DigiCert Inc, OU=www.digicert.com, CN=Thawte TLS RSA CA G1
+        Validity
+            Not Before: Oct 23 00:00:00 2025 GMT
+            Not After : Nov 15 23:59:59 2026 GMT
+        Subject: C=KR, ST=Sejong-si, O=Ministry of the Interior and Safety, CN=*.gov.kr
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:ba:c0:25:22:33:f0:e0:eb:c9:bd:e4:d4:ff:4c:
+                    e6:db:f4:d3:a2:13:5b:64:25:53:8d:c2:f2:71:35:
+                    65:e2:f9:59:f3:da:42:32:41:e4:18:26:5a:2c:d2:
+                    c2:fc:d1:9b:e5:57:86:8a:a3:01:f3:f3:86:26:ac:
+                    68:59:3a:ba:7f:79:60:52:69:e2:fe:74:30:c1:39:
+                    df:ab:24:4a:ac:6a:b6:6f:e2:95:db:e1:46:81:16:
+                    fe:82:21:33:e4:67:f0:09:0a:38:de:8d:16:5d:cb:
+                    58:df:a9:ad:31:19:12:e6:01:d7:00:20:e3:a8:f0:
+                    d6:b6:dd:06:a2:30:be:74:2d:ee:27:96:a3:e4:a2:
+                    4f:9f:ee:1e:5a:d8:e4:e1:12:95:c7:56:bf:3c:be:
+                    5f:21:9f:63:63:63:ba:fb:0a:83:a6:8e:94:b2:40:
+                    f2:c1:5f:89:79:fe:9f:f1:a2:bb:3b:c1:96:bd:b1:
+                    d4:05:7a:a6:12:8d:f0:3d:f9:d6:41:9d:d3:17:fa:
+                    a0:c3:d5:d0:8f:86:39:6f:fc:a0:af:af:ca:6e:f0:
+                    c6:80:23:16:19:de:2d:30:cb:75:b0:65:ea:79:72:
+                    5a:a7:08:28:d2:ad:e9:1e:d7:0a:88:ea:a4:9c:09:
+                    04:af:ba:c8:78:a8:5a:cc:9b:c5:9e:14:f8:c2:69:
+                    6a:e7
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Authority Key Identifier: 
+                A5:8C:FE:32:CC:EB:0F:2C:D4:19:C6:08:B8:00:24:88:5D:C3:C5:B7
+            X509v3 Subject Key Identifier: 
+                91:3B:1C:84:0A:0D:B5:56:8E:40:22:88:26:3D:9A:72:1C:9B:10:FE
+            X509v3 Subject Alternative Name: 
+                DNS:*.gov.kr, DNS:gov.kr
+            X509v3 Certificate Policies: 
+                Policy: 2.23.140.1.2.2
+                  CPS: http://www.digicert.com/CPS
+            X509v3 Key Usage: critical
+                Digital Signature, Key Encipherment
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://cdp.thawte.com/ThawteTLSRSACAG1.crl
+
+            Authority Information Access: 
+                OCSP - URI:http://status.thawte.com
+                CA Issuers - URI:http://cacerts.thawte.com/ThawteTLSRSACAG1.crt
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : D8:09:55:3B:94:4F:7A:FF:C8:16:19:6F:94:4F:85:AB:
+                                B0:F8:FC:5E:87:55:26:0F:15:D1:2E:72:BB:45:4B:14
+                    Timestamp : Oct 23 02:02:03.230 2025 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:46:02:21:00:A2:BC:8E:AA:99:78:2F:0C:18:8F:64:
+                                1F:0A:25:2B:A6:9A:4B:DB:6B:45:5D:D8:F0:E9:AD:35:
+                                7E:5F:DD:42:49:02:21:00:A7:D8:06:B7:36:6E:20:34:
+                                8E:BD:95:48:3D:64:A0:C4:4D:52:5F:41:21:66:77:7A:
+                                80:2B:F4:12:08:60:00:3D
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : C2:31:7E:57:45:19:A3:45:EE:7F:38:DE:B2:90:41:EB:
+                                C7:C2:21:5A:22:BF:7F:D5:B5:AD:76:9A:D9:0E:52:CD
+                    Timestamp : Oct 23 02:02:03.231 2025 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:21:00:F4:8D:A3:1B:84:CD:CA:3A:0E:C8:6A:
+                                EC:00:90:4E:F7:AD:1F:12:0C:D9:64:51:DB:A3:E4:11:
+                                2C:03:A0:5D:AD:02:20:30:A1:0B:4A:AB:39:D1:22:A4:
+                                1B:E4:BD:79:73:45:C3:24:5A:4F:D1:95:89:7E:C7:4F:
+                                09:4B:D5:49:B9:48:62
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 94:4E:43:87:FA:EC:C1:EF:81:F3:19:24:26:A8:18:65:
+                                01:C7:D3:5F:38:02:01:3F:72:67:7D:55:37:2E:19:D8
+                    Timestamp : Oct 23 02:02:03.244 2025 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:21:00:95:24:4E:C4:59:66:EC:72:13:95:9B:
+                                34:C8:EA:E5:43:F0:8B:44:90:11:95:FF:7C:DD:06:00:
+                                53:85:F8:96:A2:02:20:77:56:69:41:65:EC:F7:0A:34:
+                                DC:56:F4:E5:F7:02:16:23:9E:88:6C:E6:B4:CA:C5:8C:
+                                0E:54:44:32:26:2B:B8
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        aa:2c:22:d1:ca:f2:54:44:27:e5:ae:5d:38:25:75:bd:cf:3b:
+        56:d8:af:f0:fd:a5:53:95:b5:64:00:59:18:d5:15:a6:08:49:
+        45:e5:02:79:cb:57:67:bc:61:24:87:46:44:91:2a:d0:c9:5c:
+        a3:50:a5:36:23:f7:86:2a:10:e9:5b:4f:3f:3f:0c:ed:58:24:
+        e1:1d:38:95:59:57:c5:3d:e2:c6:4f:f8:75:e2:4c:47:85:57:
+        16:b4:58:9b:e3:60:83:56:f8:59:f4:ef:89:74:78:3f:ec:07:
+        3b:ea:19:52:3f:ec:c7:3f:4a:04:97:94:66:8e:86:0e:a2:4b:
+        07:ef:3b:83:e2:43:33:fb:a8:0b:20:34:5d:34:2f:d0:4b:01:
+        d8:9c:fb:90:51:32:c8:17:bc:10:ed:83:7c:24:a2:a7:c7:12:
+        46:e5:f5:fa:08:b6:8a:eb:37:7b:bc:de:90:74:31:fa:a1:e0:
+        b8:05:d5:a1:05:02:f9:74:dd:75:0f:d4:a3:93:b8:5b:56:ec:
+        3c:06:c7:fc:23:41:69:e8:ed:38:34:3d:4e:1f:76:19:5c:ed:
+        63:95:a7:a1:78:5c:bb:95:ea:35:bb:54:1f:0f:5c:79:cb:09:
+        51:88:1b:04:85:79:69:e6:28:a8:fa:e6:66:54:f4:ee:b7:45:
+        1c:de:4b:1c
+sha256 Fingerprint=83:19:A9:E9:50:80:9F:47:71:B1:45:3A:27:2E:31:AB:6E:1A:19:5F:DA:88:C3:A6:91:1B:61:74:D7:86:C2:0B

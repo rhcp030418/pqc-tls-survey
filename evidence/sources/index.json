@@ -1,0 +1,50 @@
+[
+  {
+    "id": "openssl_s_client",
+    "url": "https://docs.openssl.org/3.6/man1/openssl-s_client/",
+    "accessed_date": "2026-10-30",
+    "snapshot": "evidence/sources/openssl_s_client.html"
+  },
+  {
+    "id": "openssl_groups",
+    "url": "https://docs.openssl.org/3.6/man3/SSL_CTX_set1_curves/",
+    "accessed_date": "2026-10-30",
+    "snapshot": "evidence/sources/openssl_groups.html"
+  },
+  {
+    "id": "openssl_ciphers",
+    "url": "https://docs.openssl.org/3.6/man1/openssl-ciphers/",
+    "accessed_date": "2026-10-30",
+    "snapshot": "evidence/sources/openssl_ciphers.html"
+  },
+  {
+    "id": "fips203",
+    "url": "https://csrc.nist.gov/pubs/fips/203/final",
+    "accessed_date": "2026-10-30",
+    "snapshot": "evidence/sources/fips203.html"
+  },
+  {
+    "id": "fips204",
+    "url": "https://csrc.nist.gov/pubs/fips/204/final",
+    "accessed_date": "2026-10-30",
+    "snapshot": "evidence/sources/fips204.html"
+  },
+  {
+    "id": "rfc8446",
+    "url": "https://www.rfc-editor.org/rfc/rfc8446.txt",
+    "accessed_date": "2026-10-30",
+    "snapshot": "evidence/sources/rfc8446.html"
+  },
+  {
+    "id": "iana_tls",
+    "url": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+    "accessed_date": "2026-10-30",
+    "snapshot": "evidence/sources/iana_tls.html"
+  },
+  {
+    "id": "curl_ca",
+    "url": "https://curl.se/docs/caextract.html",
+    "accessed_date": "2026-10-30",
+    "snapshot": "evidence/sources/curl_ca.html"
+  }
+]

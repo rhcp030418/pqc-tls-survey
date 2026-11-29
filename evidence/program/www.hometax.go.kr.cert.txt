@@ -1,0 +1,120 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            d5:5e:21:af:b1:95:92:17:e6:12:94:29:b1:8c:8e:85
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA EV R36
+        Validity
+            Not Before: Sep  3 00:00:00 2026 GMT
+            Not After : Mar 20 23:59:59 2027 GMT
+        Subject: serialNumber=102-83-01521, jurisdictionC=KR, businessCategory=Government Entity, C=KR, ST=Sejong, O=National Tax Service, CN=www.hometax.go.kr
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:86:9d:ab:1c:36:7b:9a:79:9c:9a:90:7f:fe:7c:
+                    d6:22:e8:81:e3:37:ee:12:21:07:42:c1:82:6e:ff:
+                    10:dd:40:4b:bf:1a:8c:45:12:8b:16:c4:b5:54:40:
+                    91:97:4c:0b:4b:f7:96:6e:3d:5d:5b:6d:47:0b:9a:
+                    0e:ec:ff:32:5d:9f:f3:a7:4b:7d:a6:53:09:95:77:
+                    db:f0:eb:22:bf:43:9a:39:81:2f:e6:bf:78:3d:a7:
+                    6c:63:d3:1a:ef:75:0a:8c:bd:0b:b4:e2:bf:fa:9c:
+                    54:28:7f:8c:a5:52:bb:aa:23:20:a8:9b:db:0d:9d:
+                    85:a0:97:3d:f9:ee:8b:ac:0a:2c:15:35:2f:57:5f:
+                    5f:0d:84:49:61:24:f7:8a:91:c8:4a:fc:af:ad:97:
+                    8b:37:02:73:cd:6a:86:58:90:15:e0:82:d0:03:3b:
+                    36:a2:7f:d2:55:1c:47:f5:94:3f:35:db:43:94:fa:
+                    f3:61:da:22:f0:77:32:59:6f:79:41:dd:48:aa:8c:
+                    58:b4:05:05:a0:5c:40:c6:c7:e3:c0:6f:1c:87:c5:
+                    3e:e1:d8:b9:a2:e4:68:f8:95:b8:43:07:d0:29:87:
+                    e6:06:ff:cb:7d:99:8c:13:38:2b:46:59:e6:03:91:
+                    fc:6c:b3:f9:a2:21:9c:85:60:6b:bb:45:1d:73:3d:
+                    04:85
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Authority Key Identifier: 
+                98:2D:5E:1E:8F:EB:54:F4:B9:FF:55:95:AD:4C:C7:7E:A4:98:AE:7B
+            X509v3 Subject Key Identifier: 
+                B3:12:29:E9:32:45:5A:C3:AF:34:17:23:FE:83:0D:48:89:40:56:D0
+            X509v3 Key Usage: critical
+                Digital Signature, Key Encipherment
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication, TLS Web Client Authentication
+            X509v3 Certificate Policies: 
+                Policy: 1.3.6.1.4.1.6449.1.2.1.5.1
+                  CPS: https://sectigo.com/CPS
+                Policy: 2.23.140.1.1
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://crl.sectigo.com/SectigoPublicServerAuthenticationCAEVR36.crl
+
+            Authority Information Access: 
+                CA Issuers - URI:http://crt.sectigo.com/SectigoPublicServerAuthenticationCAEVR36.crt
+                OCSP - URI:http://ocsp.sectigo.com
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 59:6E:6C:33:86:94:B2:59:72:A2:56:C8:A0:E8:DD:90:
+                                4A:76:E8:08:3D:DA:87:3B:01:08:38:28:14:3C:EE:59
+                    Timestamp : Sep  3 06:00:12.444 2026 GMT
+                    Extensions: 00:00:05:00:03:19:10:56
+                    Signature : ecdsa-with-SHA256
+                                30:44:02:20:4D:3B:F5:0C:0E:9B:87:28:4F:85:40:CA:
+                                89:EB:DD:F6:5E:EB:9A:B1:66:94:AD:3C:24:6D:96:D0:
+                                53:AF:1D:C2:02:20:2A:D1:58:69:2A:88:BC:FE:2F:58:
+                                E8:58:AB:A9:39:89:DE:B1:BD:67:F0:30:1E:3F:21:87:
+                                13:98:31:6F:33:17
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 1C:9F:68:2C:E9:FA:F0:45:69:50:F8:1B:96:8A:87:DD:
+                                DB:32:10:D8:4C:E6:C8:B2:E3:82:52:4A:C4:CF:59:9F
+                    Timestamp : Sep  3 06:00:12.352 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:21:00:C0:EB:71:1A:88:67:45:CD:22:3E:20:
+                                77:AB:3F:A1:A5:F2:A3:DA:43:FF:CE:67:B9:AF:0F:25:
+                                1D:EF:91:B6:B9:02:20:41:66:38:4E:61:AC:13:68:63:
+                                58:F3:58:98:05:3E:1E:49:CB:01:C5:13:63:A0:CA:B9:
+                                DE:F3:E4:A2:F9:6B:9C
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : A2:81:00:18:73:4E:17:6E:1D:47:E0:95:40:F3:81:BA:
+                                54:66:97:CD:63:A8:43:50:71:6E:B8:09:4E:DA:F1:0D
+                    Timestamp : Sep  3 06:00:12.579 2026 GMT
+                    Extensions: 00:00:05:00:0B:AB:83:56
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:21:00:F4:9F:45:91:6B:6D:CD:DD:B9:08:46:
+                                29:8E:DD:2D:69:76:9C:4F:E4:93:2D:04:50:4F:2B:FC:
+                                03:70:27:14:4A:02:20:49:F1:63:C6:DE:70:45:8E:94:
+                                CD:90:78:56:09:DF:67:81:25:51:29:E1:DA:46:20:42:
+                                34:8A:6C:1E:07:94:21
+            X509v3 Subject Alternative Name: 
+                DNS:www.hometax.go.kr, DNS:apct.hometax.go.kr, DNS:bmail.hometax.go.kr, DNS:edu-sesw.hometax.go.kr, DNS:edu-stsw.hometax.go.kr, DNS:edu-sxmc.hometax.go.kr, DNS:edu-sxsw.hometax.go.kr, DNS:edu-tecb.hometax.go.kr, DNS:edu-tecr.hometax.go.kr, DNS:edu-teer.hometax.go.kr, DNS:edu-teet.hometax.go.kr, DNS:edu-teht.hometax.go.kr, DNS:edu-tema.hometax.go.kr, DNS:edu-tewe.hometax.go.kr, DNS:edu-tewf.hometax.go.kr, DNS:edu-teys.hometax.go.kr, DNS:edu.hometax.go.kr, DNS:esero.go.kr, DNS:help.hometax.go.kr, DNS:hometax.go.kr, DNS:m.edu-tbcm.hometax.go.kr, DNS:m.edu-tbcr.hometax.go.kr, DNS:m.edu-tbet.hometax.go.kr, DNS:m.edu-tbht.hometax.go.kr, DNS:m.edu-tbwf.hometax.go.kr, DNS:m.edu-tbys.hometax.go.kr, DNS:m.edu.hometax.go.kr, DNS:m.hometax.go.kr, DNS:m.seac.hometax.go.kr, DNS:m.secb.hometax.go.kr, DNS:m.sefd.hometax.go.kr, DNS:m.sefi.hometax.go.kr, DNS:m.seph.hometax.go.kr, DNS:m.tbcr.hometax.go.kr, DNS:m.tbct.hometax.go.kr, DNS:m.tbet.hometax.go.kr, DNS:m.tbht.hometax.go.kr, DNS:m.tbwe.hometax.go.kr, DNS:m.tbwf.hometax.go.kr, DNS:m.tbys.hometax.go.kr, DNS:m.tlad.hometax.go.kr, DNS:m.ver-seac.hometax.go.kr, DNS:m.ver-secb.hometax.go.kr, DNS:m.ver-sefd.hometax.go.kr, DNS:m.ver-sefi.hometax.go.kr, DNS:m.ver-seph.hometax.go.kr, DNS:m.ver-tbcr.hometax.go.kr, DNS:m.ver-tbct.hometax.go.kr, DNS:m.ver-tbet.hometax.go.kr, DNS:m.ver-tbht.hometax.go.kr, DNS:m.ver-tbwe.hometax.go.kr, DNS:m.ver-tbwf.hometax.go.kr, DNS:m.ver-tbys.hometax.go.kr, DNS:m.ver-tlad.hometax.go.kr, DNS:m.ver.hometax.go.kr, DNS:mail.esero.go.kr, DNS:mail.hometax.go.kr, DNS:mob.edu-tbcm.hometax.go.kr, DNS:mob.edu-tbcr.hometax.go.kr, DNS:mob.edu-tbet.hometax.go.kr, DNS:mob.edu-tbht.hometax.go.kr, DNS:mob.edu-tbwe.hometax.go.kr, DNS:mob.edu-tbwf.hometax.go.kr, DNS:mob.edu-tbys.hometax.go.kr, DNS:mob.edu.hometax.go.kr, DNS:mob.hometax.go.kr, DNS:mob.seai.hometax.go.kr, DNS:mob.secb.hometax.go.kr, DNS:mob.tbcr.hometax.go.kr, DNS:mob.tbct.hometax.go.kr, DNS:mob.tbet.hometax.go.kr, DNS:mob.tbht.hometax.go.kr, DNS:mob.tbwe.hometax.go.kr, DNS:mob.tbwf.hometax.go.kr, DNS:mob.tbys.hometax.go.kr, DNS:mob.ver-seai.hometax.go.kr, DNS:mob.ver-secb.hometax.go.kr, DNS:mob.ver-tbcr.hometax.go.kr, DNS:mob.ver-tbct.hometax.go.kr, DNS:mob.ver-tbet.hometax.go.kr, DNS:mob.ver-tbht.hometax.go.kr, DNS:mob.ver-tbwe.hometax.go.kr, DNS:mob.ver-tbwf.hometax.go.kr, DNS:mob.ver-tbys.hometax.go.kr, DNS:mob.ver.hometax.go.kr, DNS:mob.veri-seai.hometax.go.kr, DNS:mob.veri-tbcr.hometax.go.kr, DNS:mob.veri-tbct.hometax.go.kr, DNS:mob.veri-tbet.hometax.go.kr, DNS:mob.veri-tbht.hometax.go.kr, DNS:mob.veri-tbwe.hometax.go.kr, DNS:mob.veri-tbwf.hometax.go.kr, DNS:mob.veri-tbys.hometax.go.kr, DNS:mob.veri.hometax.go.kr, DNS:rmail.hometax.go.kr, DNS:scrs.hometax.go.kr, DNS:sedv.hometax.go.kr, DNS:sesp.hometax.go.kr, DNS:sesw.hometax.go.kr, DNS:spsw.hometax.go.kr, DNS:srtk.esero.go.kr, DNS:srtk.hometax.go.kr, DNS:stsw.hometax.go.kr, DNS:sxmc.hometax.go.kr, DNS:sxsw.hometax.go.kr, DNS:taxapi.hometax.go.kr, DNS:tdpp.hometax.go.kr, DNS:tecb.hometax.go.kr, DNS:tecr.hometax.go.kr, DNS:tect.hometax.go.kr, DNS:teer.hometax.go.kr, DNS:teet.hometax.go.kr, DNS:teht.hometax.go.kr, DNS:tema.hometax.go.kr, DNS:tewe.hometax.go.kr, DNS:tewf.hometax.go.kr, DNS:teys.hometax.go.kr, DNS:thmn.hometax.go.kr, DNS:ver-scrs.hometax.go.kr, DNS:ver-sesp.hometax.go.kr, DNS:ver-sesw.hometax.go.kr, DNS:ver-stsw.hometax.go.kr, DNS:ver-sxmc.hometax.go.kr, DNS:ver-sxsw.hometax.go.kr, DNS:ver-taxapi.hometax.go.kr, DNS:ver-tecb.hometax.go.kr, DNS:ver-tecr.hometax.go.kr, DNS:ver-tect.hometax.go.kr, DNS:ver-teer.hometax.go.kr, DNS:ver-teet.hometax.go.kr, DNS:ver-teht.hometax.go.kr, DNS:ver-tema.hometax.go.kr, DNS:ver-tewe.hometax.go.kr, DNS:ver-tewf.hometax.go.kr, DNS:ver-teys.hometax.go.kr, DNS:ver.hometax.go.kr, DNS:veri-sesp.hometax.go.kr, DNS:veri-sesw.hometax.go.kr, DNS:veri-sxmc.hometax.go.kr, DNS:veri-sxsw.hometax.go.kr, DNS:veri-tecb.hometax.go.kr, DNS:veri-tecr.hometax.go.kr, DNS:veri-tect.hometax.go.kr, DNS:veri-teer.hometax.go.kr, DNS:veri-teet.hometax.go.kr, DNS:veri-teht.hometax.go.kr, DNS:veri-tema.hometax.go.kr, DNS:veri-tewe.hometax.go.kr, DNS:veri-tewf.hometax.go.kr, DNS:veri-teys.hometax.go.kr, DNS:veri.hometax.go.kr
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        a3:b5:61:17:62:6b:3e:99:1b:bb:e6:9d:ca:af:c9:f0:b5:03:
+        72:3a:2c:27:ba:d7:ae:17:72:98:c9:82:3d:a8:67:6f:54:77:
+        64:9b:48:58:27:16:b1:64:7f:52:06:18:1c:ba:28:1b:48:12:
+        11:86:57:2c:e7:f1:3c:66:c4:32:9f:a5:2f:0e:9f:47:f4:3d:
+        ee:67:c2:25:63:a0:24:a5:0d:aa:52:f4:e7:0f:20:ce:60:de:
+        0f:d0:e6:4f:6e:58:4d:22:23:c6:29:5c:7d:ec:89:ad:bf:17:
+        d7:a3:67:c1:4c:23:49:88:56:71:17:69:0c:88:0c:d8:61:7f:
+        d9:bd:58:9e:2d:3f:62:1c:cd:81:14:df:9b:0f:51:40:8b:1d:
+        f9:0a:2a:68:9d:69:85:18:82:88:4c:e2:60:1e:7b:6b:2e:2d:
+        66:dd:2a:37:a9:ca:cf:53:ef:bd:66:97:1c:52:ee:36:53:cf:
+        9b:15:d2:63:55:98:44:34:96:ed:1a:c6:9a:c0:0c:c0:09:6b:
+        bd:51:fc:dc:8e:a2:a6:4a:f7:43:fc:53:d1:58:3b:f1:7f:92:
+        52:84:0f:d9:2b:83:50:e0:49:59:80:62:04:ec:05:fb:82:92:
+        5f:3a:14:b8:6b:6d:df:52:7c:85:83:86:db:da:93:4e:0a:8a:
+        34:68:30:1b:b9:41:36:ec:00:13:66:1a:bd:8d:eb:1e:2e:ba:
+        47:f1:6d:20:9b:7d:a5:f2:31:cf:8e:7b:47:98:8e:ba:42:cc:
+        7f:8f:8f:0e:dd:cb:40:4d:0b:99:5d:28:48:1d:53:2d:93:e2:
+        c0:8e:5a:aa:98:33:12:6e:46:84:56:49:ad:a4:92:e0:57:03:
+        92:29:8b:86:ce:ac:ae:df:e7:7e:4e:31:b3:ae:01:2d:a9:97:
+        42:5b:55:dc:94:26:04:a5:6d:69:0e:f8:cb:f0:9d:e1:a9:bb:
+        8d:e1:ac:18:18:c0:94:52:ef:03:13:8b:89:96:c0:64:54:ea:
+        63:7a:14:df:df:6a
+sha256 Fingerprint=2E:42:E9:5A:E9:BF:72:4C:5F:F1:41:CB:4C:0E:72:E3:3F:2B:0D:87:1F:6D:9D:69:23:B0:6A:5A:29:8C:31:C9

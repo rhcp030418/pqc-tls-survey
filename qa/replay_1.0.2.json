@@ -1,0 +1,189 @@
+{
+  "date_kst": "2026-11-09",
+  "version": "1.0.2",
+  "original_source_sha256": "cc29971564fc8ac168ab626482e55d49ff16505a9e0ca1c314b81383b71cf1dd",
+  "revised_source_sha256": "7a425e384b534c74d6ae09063d32286ef63729e37d6496b3597b5bffac0d6989",
+  "mode": "기존 로그 오프라인 재판독",
+  "direct_process_status": "직접 조사 종료 코드 미보존. 직접 로그 재판독 시 성공 종료를 가정하여 필드만 대조함. 프로그램 자료는 저장된 반환 코드 적용.",
+  "catalog": "evidence/program_final/cipher_catalog.txt",
+  "per_method_counts": {
+    "direct": {
+      "해당 연결에서 PQC 미사용": 8,
+      "적용 확인": 4
+    },
+    "program_final": {
+      "해당 연결에서 PQC 미사용": 8,
+      "적용 확인": 4
+    }
+  },
+  "rows": [
+    {
+      "source": "direct",
+      "domain": "www.kbstar.com",
+      "status": "해당 연결에서 PQC 미사용",
+      "fields_matched": 10,
+      "fingerprint": "8E:CF:69:BF:9E:5C:46:7E:02:8D:6B:CF:B7:38:60:BD:AC:CD:29:7A:C2:60:E8:7A:29:22:BC:1B:25:10:83:FC"
+    },
+    {
+      "source": "direct",
+      "domain": "www.shinhan.com",
+      "status": "해당 연결에서 PQC 미사용",
+      "fields_matched": 10,
+      "fingerprint": "8D:44:23:E0:58:B9:FC:79:5D:08:0C:3B:3D:01:02:21:A3:F7:42:52:B9:03:E4:9C:2C:2F:7C:63:10:63:FF:71"
+    },
+    {
+      "source": "direct",
+      "domain": "www.wooribank.com",
+      "status": "해당 연결에서 PQC 미사용",
+      "fields_matched": 10,
+      "fingerprint": "AF:6B:CC:AE:EA:1B:E1:6B:9B:A5:D9:84:97:99:45:E3:16:3C:0D:DC:7C:A0:C8:3A:C2:28:8E:F4:7A:EE:22:A6"
+    },
+    {
+      "source": "direct",
+      "domain": "www.gov.kr",
+      "status": "해당 연결에서 PQC 미사용",
+      "fields_matched": 10,
+      "fingerprint": "83:19:A9:E9:50:80:9F:47:71:B1:45:3A:27:2E:31:AB:6E:1A:19:5F:DA:88:C3:A6:91:1B:61:74:D7:86:C2:0B"
+    },
+    {
+      "source": "direct",
+      "domain": "www.hometax.go.kr",
+      "status": "해당 연결에서 PQC 미사용",
+      "fields_matched": 10,
+      "fingerprint": "2E:42:E9:5A:E9:BF:72:4C:5F:F1:41:CB:4C:0E:72:E3:3F:2B:0D:87:1F:6D:9D:69:23:B0:6A:5A:29:8C:31:C9"
+    },
+    {
+      "source": "direct",
+      "domain": "www.korea.kr",
+      "status": "해당 연결에서 PQC 미사용",
+      "fields_matched": 10,
+      "fingerprint": "D2:D4:EC:4D:8C:87:5B:18:57:FC:F2:04:0A:AB:E0:4C:13:4E:1F:9B:7A:1B:EE:52:3F:60:01:1F:BA:CB:13:75"
+    },
+    {
+      "source": "direct",
+      "domain": "www.naver.com",
+      "status": "적용 확인",
+      "fields_matched": 10,
+      "fingerprint": "D1:7F:A2:62:38:C4:9A:BE:DA:0D:E7:A5:30:AA:81:46:82:55:97:CC:46:B9:40:53:DD:05:FD:5A:06:C8:D0:1F"
+    },
+    {
+      "source": "direct",
+      "domain": "www.daum.net",
+      "status": "해당 연결에서 PQC 미사용",
+      "fields_matched": 10,
+      "fingerprint": "CF:78:84:B1:A6:CD:52:B6:5F:31:16:56:19:FB:5E:1F:90:DA:AB:B0:8D:1C:B8:52:D0:91:28:3A:14:4A:F2:AB"
+    },
+    {
+      "source": "direct",
+      "domain": "www.nate.com",
+      "status": "해당 연결에서 PQC 미사용",
+      "fields_matched": 10,
+      "fingerprint": "DD:1E:61:F2:A3:79:1F:87:F6:34:47:4B:90:50:87:A2:D9:57:EB:58:41:F7:6C:3B:C1:64:FE:0E:CC:64:4E:5B"
+    },
+    {
+      "source": "direct",
+      "domain": "www.coupang.com",
+      "status": "적용 확인",
+      "fields_matched": 10,
+      "fingerprint": "83:BB:B2:96:13:17:4F:19:1D:DA:5F:EA:69:99:E9:D0:4B:E4:61:12:D7:F8:B0:09:2D:80:D6:AA:4C:8A:8C:8A"
+    },
+    {
+      "source": "direct",
+      "domain": "www.11st.co.kr",
+      "status": "적용 확인",
+      "fields_matched": 10,
+      "fingerprint": "E2:BA:33:76:43:34:6A:BE:5C:DC:85:3F:60:6C:E3:DD:2E:B6:12:3B:02:D9:31:77:A8:01:15:E2:72:E0:36:82"
+    },
+    {
+      "source": "direct",
+      "domain": "www.gmarket.co.kr",
+      "status": "적용 확인",
+      "fields_matched": 10,
+      "fingerprint": "4C:34:D7:4E:30:C0:ED:B8:D1:B6:AC:C0:9B:19:7B:33:AA:CD:49:55:B3:A4:99:85:71:38:52:F3:42:64:84:34"
+    },
+    {
+      "source": "program_final",
+      "domain": "www.kbstar.com",
+      "status": "해당 연결에서 PQC 미사용",
+      "fields_matched": 10,
+      "fingerprint": "8E:CF:69:BF:9E:5C:46:7E:02:8D:6B:CF:B7:38:60:BD:AC:CD:29:7A:C2:60:E8:7A:29:22:BC:1B:25:10:83:FC"
+    },
+    {
+      "source": "program_final",
+      "domain": "www.shinhan.com",
+      "status": "해당 연결에서 PQC 미사용",
+      "fields_matched": 10,
+      "fingerprint": "8D:44:23:E0:58:B9:FC:79:5D:08:0C:3B:3D:01:02:21:A3:F7:42:52:B9:03:E4:9C:2C:2F:7C:63:10:63:FF:71"
+    },
+    {
+      "source": "program_final",
+      "domain": "www.wooribank.com",
+      "status": "해당 연결에서 PQC 미사용",
+      "fields_matched": 10,
+      "fingerprint": "AF:6B:CC:AE:EA:1B:E1:6B:9B:A5:D9:84:97:99:45:E3:16:3C:0D:DC:7C:A0:C8:3A:C2:28:8E:F4:7A:EE:22:A6"
+    },
+    {
+      "source": "program_final",
+      "domain": "www.gov.kr",
+      "status": "해당 연결에서 PQC 미사용",
+      "fields_matched": 10,
+      "fingerprint": "83:19:A9:E9:50:80:9F:47:71:B1:45:3A:27:2E:31:AB:6E:1A:19:5F:DA:88:C3:A6:91:1B:61:74:D7:86:C2:0B"
+    },
+    {
+      "source": "program_final",
+      "domain": "www.hometax.go.kr",
+      "status": "해당 연결에서 PQC 미사용",
+      "fields_matched": 10,
+      "fingerprint": "2E:42:E9:5A:E9:BF:72:4C:5F:F1:41:CB:4C:0E:72:E3:3F:2B:0D:87:1F:6D:9D:69:23:B0:6A:5A:29:8C:31:C9"
+    },
+    {
+      "source": "program_final",
+      "domain": "www.korea.kr",
+      "status": "해당 연결에서 PQC 미사용",
+      "fields_matched": 10,
+      "fingerprint": "D2:D4:EC:4D:8C:87:5B:18:57:FC:F2:04:0A:AB:E0:4C:13:4E:1F:9B:7A:1B:EE:52:3F:60:01:1F:BA:CB:13:75"
+    },
+    {
+      "source": "program_final",
+      "domain": "www.naver.com",
+      "status": "적용 확인",
+      "fields_matched": 10,
+      "fingerprint": "D1:7F:A2:62:38:C4:9A:BE:DA:0D:E7:A5:30:AA:81:46:82:55:97:CC:46:B9:40:53:DD:05:FD:5A:06:C8:D0:1F"
+    },
+    {
+      "source": "program_final",
+      "domain": "www.daum.net",
+      "status": "해당 연결에서 PQC 미사용",
+      "fields_matched": 10,
+      "fingerprint": "CF:78:84:B1:A6:CD:52:B6:5F:31:16:56:19:FB:5E:1F:90:DA:AB:B0:8D:1C:B8:52:D0:91:28:3A:14:4A:F2:AB"
+    },
+    {
+      "source": "program_final",
+      "domain": "www.nate.com",
+      "status": "해당 연결에서 PQC 미사용",
+      "fields_matched": 10,
+      "fingerprint": "DD:1E:61:F2:A3:79:1F:87:F6:34:47:4B:90:50:87:A2:D9:57:EB:58:41:F7:6C:3B:C1:64:FE:0E:CC:64:4E:5B"
+    },
+    {
+      "source": "program_final",
+      "domain": "www.coupang.com",
+      "status": "적용 확인",
+      "fields_matched": 10,
+      "fingerprint": "83:BB:B2:96:13:17:4F:19:1D:DA:5F:EA:69:99:E9:D0:4B:E4:61:12:D7:F8:B0:09:2D:80:D6:AA:4C:8A:8C:8A"
+    },
+    {
+      "source": "program_final",
+      "domain": "www.11st.co.kr",
+      "status": "적용 확인",
+      "fields_matched": 10,
+      "fingerprint": "E2:BA:33:76:43:34:6A:BE:5C:DC:85:3F:60:6C:E3:DD:2E:B6:12:3B:02:D9:31:77:A8:01:15:E2:72:E0:36:82"
+    },
+    {
+      "source": "program_final",
+      "domain": "www.gmarket.co.kr",
+      "status": "적용 확인",
+      "fields_matched": 10,
+      "fingerprint": "4C:34:D7:4E:30:C0:ED:B8:D1:B6:AC:C0:9B:19:7B:33:AA:CD:49:55:B3:A4:99:85:71:38:52:F3:42:64:84:34"
+    }
+  ]
+}

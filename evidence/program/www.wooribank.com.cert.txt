@@ -1,0 +1,116 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            0c:70:92:f0:e3:ae:ff:dc:72:6f:ef:e9:b1:0d:cc:ca
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=US, O=DigiCert Inc, CN=GeoTrust EV RSA CA G2
+        Validity
+            Not Before: Jul 21 00:00:00 2026 GMT
+            Not After : Feb  4 23:59:59 2027 GMT
+        Subject: jurisdictionC=KR, jurisdictionST=Seoul, businessCategory=Private Organization, serialNumber=110111-0023393, C=KR, ST=Seoul, L=Jung District, O=Woori Bank Co., Ltd., CN=www.wooribank.com
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:d1:ed:14:63:a6:43:d3:1d:ab:27:14:ad:64:53:
+                    38:eb:bc:a3:98:e4:eb:13:02:c5:fd:53:5c:68:18:
+                    eb:64:81:96:3c:0f:65:7a:f7:dd:55:6b:92:88:03:
+                    3a:08:af:6c:c8:71:21:28:9f:df:62:d1:08:95:e2:
+                    f5:f6:d3:55:88:a7:b1:f9:5a:32:17:e1:01:76:bb:
+                    08:96:3b:3f:f0:16:20:b5:2b:11:dc:7d:08:88:4f:
+                    34:42:37:a3:2d:8c:53:66:1f:bf:1b:a9:cd:72:5b:
+                    94:0d:04:8e:69:1b:f8:42:cc:f7:48:68:3d:34:2e:
+                    a0:85:ae:fa:d8:4c:b0:a1:f2:df:db:5d:c2:db:72:
+                    da:d1:9f:75:69:6a:05:eb:e2:bb:c7:21:75:c4:ea:
+                    45:67:31:93:17:09:e0:00:7e:66:7b:6e:f0:03:1a:
+                    64:56:5e:a6:43:8b:f9:62:3e:76:de:80:d5:14:07:
+                    19:8e:ee:e9:98:c2:68:12:4d:0c:ac:0d:32:03:10:
+                    68:d8:51:72:75:e7:4d:15:07:f2:59:ab:1a:3d:51:
+                    c0:cd:c9:27:78:5f:45:d5:2f:c4:10:e1:1c:b6:c3:
+                    b4:1c:d2:36:45:7b:24:c8:14:9f:b3:2e:37:1b:00:
+                    4c:d9:28:4b:4c:dd:3f:be:bf:b3:20:aa:b9:fa:73:
+                    df:55
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Authority Key Identifier: 
+                28:D2:CF:EE:09:84:75:DD:B5:B2:B5:BF:3C:D5:A0:C6:73:88:5D:1F
+            X509v3 Subject Key Identifier: 
+                DE:7B:A5:B1:BD:C7:4D:18:ED:7E:E1:E8:17:DE:37:84:AC:F8:E0:8B
+            X509v3 Subject Alternative Name: 
+                DNS:www.wooribank.com, DNS:wooribank.com
+            X509v3 Certificate Policies: 
+                Policy: 2.16.840.1.114412.2.1
+                Policy: 2.23.140.1.1
+                  CPS: http://www.digicert.com/CPS
+            X509v3 Key Usage: critical
+                Digital Signature, Key Encipherment
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication, TLS Web Client Authentication
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://crl3.digicert.com/GeoTrustEVRSACAG2.crl
+
+                Full Name:
+                  URI:http://crl4.digicert.com/GeoTrustEVRSACAG2.crl
+
+            Authority Information Access: 
+                OCSP - URI:http://ocsp.digicert.com
+                CA Issuers - URI:http://cacerts.digicert.com/GeoTrustEVRSACAG2.crt
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 4C:63:DC:98:E5:9C:1D:AB:88:F6:1E:8A:3D:DE:AE:8F:
+                                AB:44:A3:37:7B:5F:9B:94:C3:FB:A1:9C:FC:C1:BE:26
+                    Timestamp : Jul 21 02:27:06.383 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:46:02:21:00:D8:1C:E4:EB:87:81:F9:1C:24:7A:A4:
+                                7D:88:79:6B:FE:87:A1:43:E9:6E:00:AA:B2:54:42:A4:
+                                F1:7E:D6:96:9C:02:21:00:BE:FD:63:8C:1C:B9:C6:01:
+                                23:16:79:CF:C4:05:FF:EB:9B:A9:69:D9:F1:E8:79:C8:
+                                86:5C:65:5B:E7:E8:66:AC
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : D6:D5:8D:A9:D0:17:53:F3:6A:4A:A0:C7:57:49:02:AF:
+                                EB:C7:DC:2C:D3:8C:D9:F7:64:C8:0C:89:19:1E:9F:02
+                    Timestamp : Jul 21 02:27:06.372 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:44:02:20:0B:68:F4:62:0E:E5:29:22:81:5D:E6:8C:
+                                11:2F:96:ED:AF:90:82:9D:50:7E:03:2C:E3:CC:9E:45:
+                                37:FC:2B:F4:02:20:12:DA:7E:F3:5F:68:A3:5C:41:C6:
+                                4E:EE:25:66:3C:1C:A6:7F:F0:F1:D6:D8:7F:2A:D7:B2:
+                                99:F6:C0:96:6F:50
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 44:C2:BD:0C:E9:14:0E:64:A5:C9:4A:01:93:0A:5A:A1:
+                                BB:35:97:0E:00:EE:11:16:89:68:2A:1C:44:D7:B5:66
+                    Timestamp : Jul 21 02:27:06.424 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:20:42:4F:91:46:DC:89:BA:E3:3A:87:A1:A0:
+                                4D:F1:82:FD:2F:04:8A:B2:83:5D:93:5A:D2:75:B3:74:
+                                5B:4C:3C:92:02:21:00:E5:9C:C6:A5:06:B0:EF:4A:A5:
+                                44:D8:98:6C:B0:5D:83:7A:AF:6D:42:09:94:C8:38:97:
+                                31:8C:09:1A:12:44:56
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        cd:aa:00:7b:94:a3:a8:af:b8:ee:3f:a4:8d:8d:ff:90:df:95:
+        49:02:14:85:6a:92:5d:ad:8d:87:d1:c6:d7:22:98:04:c3:88:
+        6d:53:e7:5f:2e:9a:24:71:69:27:6e:58:5c:1c:7d:84:66:d5:
+        96:3f:c0:01:a1:68:7a:16:e2:04:74:1a:25:e5:03:ba:38:be:
+        e7:5c:8f:14:35:7e:6c:42:e9:6e:19:8d:79:a2:6e:bf:67:c7:
+        50:fe:b6:54:40:6f:b0:0c:96:93:df:d6:b8:70:c1:13:18:b0:
+        7b:9e:f6:22:b7:ff:1f:5f:b7:96:c2:10:ac:a7:04:57:61:ae:
+        67:c1:bb:35:39:5c:7b:7c:38:fc:ed:b5:bd:18:28:bd:d5:f3:
+        de:58:a9:cd:65:6f:80:8d:e8:ae:5b:3d:0f:c4:df:27:9f:47:
+        d6:4d:0a:5f:4b:e4:2b:59:9a:b1:ae:1e:32:e5:47:11:54:9d:
+        0c:f0:6a:a5:f3:df:ad:fe:53:1a:8e:75:a6:5b:54:d4:16:0f:
+        80:ad:aa:d9:22:82:2d:f9:c0:14:2e:54:f8:e0:7e:d8:14:12:
+        35:c6:a6:32:ff:6e:d6:44:7b:51:43:25:6f:43:7b:3c:f5:36:
+        da:b2:bb:d3:55:1a:eb:65:c6:1e:ef:72:48:b8:77:d7:f5:7b:
+        ac:7d:73:6c
+sha256 Fingerprint=E7:18:79:65:ED:3B:26:9B:6B:F8:65:1D:B2:51:68:56:A4:99:77:BB:54:CD:43:4D:C8:DD:14:68:DD:FE:41:91

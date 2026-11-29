@@ -1,0 +1,17 @@
+test_cipher_version_conflict (test_survey_tls.RegressionTests.test_cipher_version_conflict) ... ok
+test_cipher_vintage_is_not_protocol (test_survey_tls.RegressionTests.test_cipher_vintage_is_not_protocol) ... ok
+test_failed_connection_cannot_confirm_pqc (test_survey_tls.RegressionTests.test_failed_connection_cannot_confirm_pqc) ... ok
+test_fingerprint_format_and_identity (test_survey_tls.RegressionTests.test_fingerprint_format_and_identity) ... ok
+test_missing_group_cannot_use_tls13_as_proof (test_survey_tls.RegressionTests.test_missing_group_cannot_use_tls13_as_proof) ... ok
+test_mixed_case_duplicate_rejected_before_collection (test_survey_tls.RegressionTests.test_mixed_case_duplicate_rejected_before_collection) ... ok
+test_real_hybrid (test_survey_tls.RegressionTests.test_real_hybrid) ... ok
+test_session_cipher_fallback_and_conflict (test_survey_tls.RegressionTests.test_session_cipher_fallback_and_conflict) ... ok
+test_timeout_cannot_confirm_pqc (test_survey_tls.RegressionTests.test_timeout_cannot_confirm_pqc) ... ok
+test_unknown_group_is_not_classified_by_substring (test_survey_tls.RegressionTests.test_unknown_group_is_not_classified_by_substring) ... ok
+test_unregistered_cipher (test_survey_tls.RegressionTests.test_unregistered_cipher) ... ok
+test_x509_failure_blocks_partial_output (test_survey_tls.RegressionTests.test_x509_failure_blocks_partial_output) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.318s
+
+OK

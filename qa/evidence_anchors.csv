@@ -1,0 +1,95 @@
+﻿method,domain,field,file,line,excerpt
+direct,www.kbstar.com,protocol,evidence/direct/www.kbstar.com.tls.txt,105,Protocol: TLSv1.2
+direct,www.kbstar.com,cipher,evidence/direct/www.kbstar.com.tls.txt,104,"New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384"
+direct,www.kbstar.com,validation,evidence/direct/www.kbstar.com.tls.txt,101,Verification: OK
+direct,www.kbstar.com,group,evidence/direct/www.kbstar.com.tls.txt,98,"Peer Temp Key: ECDH, prime256v1, 256 bits"
+program,www.kbstar.com,protocol,evidence/program_final/www.kbstar.com.tls.txt,105,Protocol: TLSv1.2
+program,www.kbstar.com,cipher,evidence/program_final/www.kbstar.com.tls.txt,104,"New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384"
+program,www.kbstar.com,validation,evidence/program_final/www.kbstar.com.tls.txt,101,Verification: OK
+program,www.kbstar.com,group,evidence/program_final/www.kbstar.com.tls.txt,98,"Peer Temp Key: ECDH, prime256v1, 256 bits"
+direct,www.shinhan.com,protocol,evidence/direct/www.shinhan.com.tls.txt,124,Protocol: TLSv1.2
+direct,www.shinhan.com,cipher,evidence/direct/www.shinhan.com.tls.txt,123,"New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384"
+direct,www.shinhan.com,validation,evidence/direct/www.shinhan.com.tls.txt,120,Verification: OK
+direct,www.shinhan.com,group,evidence/direct/www.shinhan.com.tls.txt,117,"Peer Temp Key: ECDH, prime256v1, 256 bits"
+program,www.shinhan.com,protocol,evidence/program_final/www.shinhan.com.tls.txt,124,Protocol: TLSv1.2
+program,www.shinhan.com,cipher,evidence/program_final/www.shinhan.com.tls.txt,123,"New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384"
+program,www.shinhan.com,validation,evidence/program_final/www.shinhan.com.tls.txt,120,Verification: OK
+program,www.shinhan.com,group,evidence/program_final/www.shinhan.com.tls.txt,117,"Peer Temp Key: ECDH, prime256v1, 256 bits"
+direct,www.wooribank.com,protocol,evidence/direct/www.wooribank.com.tls.txt,104,Protocol: TLSv1.2
+direct,www.wooribank.com,cipher,evidence/direct/www.wooribank.com.tls.txt,103,"New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384"
+direct,www.wooribank.com,validation,evidence/direct/www.wooribank.com.tls.txt,100,Verification: OK
+direct,www.wooribank.com,group,evidence/direct/www.wooribank.com.tls.txt,97,"Peer Temp Key: ECDH, prime256v1, 256 bits"
+program,www.wooribank.com,protocol,evidence/program_final/www.wooribank.com.tls.txt,104,Protocol: TLSv1.2
+program,www.wooribank.com,cipher,evidence/program_final/www.wooribank.com.tls.txt,103,"New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384"
+program,www.wooribank.com,validation,evidence/program_final/www.wooribank.com.tls.txt,100,Verification: OK
+program,www.wooribank.com,group,evidence/program_final/www.wooribank.com.tls.txt,97,"Peer Temp Key: ECDH, prime256v1, 256 bits"
+direct,www.gov.kr,protocol,evidence/direct/www.gov.kr.tls.txt,123,Protocol: TLSv1.3
+direct,www.gov.kr,cipher,evidence/direct/www.gov.kr.tls.txt,122,"New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+direct,www.gov.kr,validation,evidence/direct/www.gov.kr.tls.txt,119,Verification: OK
+direct,www.gov.kr,group,evidence/direct/www.gov.kr.tls.txt,116,"Peer Temp Key: X25519, 253 bits"
+program,www.gov.kr,protocol,evidence/program_final/www.gov.kr.tls.txt,123,Protocol: TLSv1.3
+program,www.gov.kr,cipher,evidence/program_final/www.gov.kr.tls.txt,122,"New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+program,www.gov.kr,validation,evidence/program_final/www.gov.kr.tls.txt,119,Verification: OK
+program,www.gov.kr,group,evidence/program_final/www.gov.kr.tls.txt,116,"Peer Temp Key: X25519, 253 bits"
+direct,www.hometax.go.kr,protocol,evidence/direct/www.hometax.go.kr.tls.txt,263,Protocol: TLSv1.2
+direct,www.hometax.go.kr,cipher,evidence/direct/www.hometax.go.kr.tls.txt,262,"New, SSLv3, Cipher is AES256-SHA"
+direct,www.hometax.go.kr,validation,evidence/direct/www.hometax.go.kr.tls.txt,259,Verification: OK
+program,www.hometax.go.kr,protocol,evidence/program_final/www.hometax.go.kr.tls.txt,263,Protocol: TLSv1.2
+program,www.hometax.go.kr,cipher,evidence/program_final/www.hometax.go.kr.tls.txt,262,"New, SSLv3, Cipher is AES256-SHA"
+program,www.hometax.go.kr,validation,evidence/program_final/www.hometax.go.kr.tls.txt,259,Verification: OK
+direct,www.korea.kr,protocol,evidence/direct/www.korea.kr.tls.txt,123,Protocol: TLSv1.3
+direct,www.korea.kr,cipher,evidence/direct/www.korea.kr.tls.txt,122,"New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+direct,www.korea.kr,validation,evidence/direct/www.korea.kr.tls.txt,119,Verification: OK
+direct,www.korea.kr,group,evidence/direct/www.korea.kr.tls.txt,116,"Peer Temp Key: X25519, 253 bits"
+program,www.korea.kr,protocol,evidence/program_final/www.korea.kr.tls.txt,123,Protocol: TLSv1.3
+program,www.korea.kr,cipher,evidence/program_final/www.korea.kr.tls.txt,122,"New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+program,www.korea.kr,validation,evidence/program_final/www.korea.kr.tls.txt,119,Verification: OK
+program,www.korea.kr,group,evidence/program_final/www.korea.kr.tls.txt,116,"Peer Temp Key: X25519, 253 bits"
+direct,www.naver.com,protocol,evidence/direct/www.naver.com.tls.txt,107,Protocol: TLSv1.3
+direct,www.naver.com,cipher,evidence/direct/www.naver.com.tls.txt,106,"New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+direct,www.naver.com,validation,evidence/direct/www.naver.com.tls.txt,103,Verification: OK
+direct,www.naver.com,group,evidence/direct/www.naver.com.tls.txt,100,Negotiated TLS1.3 group: X25519MLKEM768
+program,www.naver.com,protocol,evidence/program_final/www.naver.com.tls.txt,107,Protocol: TLSv1.3
+program,www.naver.com,cipher,evidence/program_final/www.naver.com.tls.txt,106,"New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+program,www.naver.com,validation,evidence/program_final/www.naver.com.tls.txt,103,Verification: OK
+program,www.naver.com,group,evidence/program_final/www.naver.com.tls.txt,100,Negotiated TLS1.3 group: X25519MLKEM768
+direct,www.daum.net,protocol,evidence/direct/www.daum.net.tls.txt,123,Protocol: TLSv1.3
+direct,www.daum.net,cipher,evidence/direct/www.daum.net.tls.txt,122,"New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+direct,www.daum.net,validation,evidence/direct/www.daum.net.tls.txt,119,Verification: OK
+direct,www.daum.net,group,evidence/direct/www.daum.net.tls.txt,116,"Peer Temp Key: X25519, 253 bits"
+program,www.daum.net,protocol,evidence/program_final/www.daum.net.tls.txt,123,Protocol: TLSv1.3
+program,www.daum.net,cipher,evidence/program_final/www.daum.net.tls.txt,122,"New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+program,www.daum.net,validation,evidence/program_final/www.daum.net.tls.txt,119,Verification: OK
+program,www.daum.net,group,evidence/program_final/www.daum.net.tls.txt,116,"Peer Temp Key: X25519, 253 bits"
+direct,www.nate.com,protocol,evidence/direct/www.nate.com.tls.txt,162,Protocol: TLSv1.2
+direct,www.nate.com,cipher,evidence/direct/www.nate.com.tls.txt,161,"New, TLSv1.2, Cipher is ECDHE-RSA-AES128-GCM-SHA256"
+direct,www.nate.com,validation,evidence/direct/www.nate.com.tls.txt,158,Verification: OK
+direct,www.nate.com,group,evidence/direct/www.nate.com.tls.txt,155,"Peer Temp Key: X25519, 253 bits"
+program,www.nate.com,protocol,evidence/program_final/www.nate.com.tls.txt,162,Protocol: TLSv1.2
+program,www.nate.com,cipher,evidence/program_final/www.nate.com.tls.txt,161,"New, TLSv1.2, Cipher is ECDHE-RSA-AES128-GCM-SHA256"
+program,www.nate.com,validation,evidence/program_final/www.nate.com.tls.txt,158,Verification: OK
+program,www.nate.com,group,evidence/program_final/www.nate.com.tls.txt,155,"Peer Temp Key: X25519, 253 bits"
+direct,www.coupang.com,protocol,evidence/direct/www.coupang.com.tls.txt,101,Protocol: TLSv1.3
+direct,www.coupang.com,cipher,evidence/direct/www.coupang.com.tls.txt,100,"New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+direct,www.coupang.com,validation,evidence/direct/www.coupang.com.tls.txt,97,Verification: OK
+direct,www.coupang.com,group,evidence/direct/www.coupang.com.tls.txt,94,Negotiated TLS1.3 group: X25519MLKEM768
+program,www.coupang.com,protocol,evidence/program_final/www.coupang.com.tls.txt,101,Protocol: TLSv1.3
+program,www.coupang.com,cipher,evidence/program_final/www.coupang.com.tls.txt,100,"New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+program,www.coupang.com,validation,evidence/program_final/www.coupang.com.tls.txt,97,Verification: OK
+program,www.coupang.com,group,evidence/program_final/www.coupang.com.tls.txt,94,Negotiated TLS1.3 group: X25519MLKEM768
+direct,www.11st.co.kr,protocol,evidence/direct/www.11st.co.kr.tls.txt,157,Protocol: TLSv1.3
+direct,www.11st.co.kr,cipher,evidence/direct/www.11st.co.kr.tls.txt,156,"New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+direct,www.11st.co.kr,validation,evidence/direct/www.11st.co.kr.tls.txt,153,Verification: OK
+direct,www.11st.co.kr,group,evidence/direct/www.11st.co.kr.tls.txt,150,Negotiated TLS1.3 group: X25519MLKEM768
+program,www.11st.co.kr,protocol,evidence/program_final/www.11st.co.kr.tls.txt,157,Protocol: TLSv1.3
+program,www.11st.co.kr,cipher,evidence/program_final/www.11st.co.kr.tls.txt,156,"New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+program,www.11st.co.kr,validation,evidence/program_final/www.11st.co.kr.tls.txt,153,Verification: OK
+program,www.11st.co.kr,group,evidence/program_final/www.11st.co.kr.tls.txt,150,Negotiated TLS1.3 group: X25519MLKEM768
+direct,www.gmarket.co.kr,protocol,evidence/direct/www.gmarket.co.kr.tls.txt,97,Protocol: TLSv1.3
+direct,www.gmarket.co.kr,cipher,evidence/direct/www.gmarket.co.kr.tls.txt,96,"New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+direct,www.gmarket.co.kr,validation,evidence/direct/www.gmarket.co.kr.tls.txt,93,Verification: OK
+direct,www.gmarket.co.kr,group,evidence/direct/www.gmarket.co.kr.tls.txt,90,Negotiated TLS1.3 group: X25519MLKEM768
+program,www.gmarket.co.kr,protocol,evidence/program_final/www.gmarket.co.kr.tls.txt,97,Protocol: TLSv1.3
+program,www.gmarket.co.kr,cipher,evidence/program_final/www.gmarket.co.kr.tls.txt,96,"New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+program,www.gmarket.co.kr,validation,evidence/program_final/www.gmarket.co.kr.tls.txt,93,Verification: OK
+program,www.gmarket.co.kr,group,evidence/program_final/www.gmarket.co.kr.tls.txt,90,Negotiated TLS1.3 group: X25519MLKEM768

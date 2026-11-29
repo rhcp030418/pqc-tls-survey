@@ -1,0 +1,45 @@
+﻿원 조사 로그 및 제출용 발췌본의 24건 파싱 결과 동일. 원본 근거 위치 94개 동일.
+test_cipher_version_conflict (test_survey_tls.RegressionTests.test_cipher_version_conflict) ... ok
+test_cipher_vintage_is_not_protocol (test_survey_tls.RegressionTests.test_cipher_vintage_is_not_protocol) ... ok
+test_failed_connection_cannot_confirm_pqc (test_survey_tls.RegressionTests.test_failed_connection_cannot_confirm_pqc) ... ok
+test_fingerprint_format_and_identity (test_survey_tls.RegressionTests.test_fingerprint_format_and_identity) ... ok
+test_missing_group_cannot_use_tls13_as_proof (test_survey_tls.RegressionTests.test_missing_group_cannot_use_tls13_as_proof) ... ok
+test_mixed_case_duplicate_rejected_before_collection (test_survey_tls.RegressionTests.test_mixed_case_duplicate_rejected_before_collection) ... ok
+test_real_hybrid (test_survey_tls.RegressionTests.test_real_hybrid) ... ok
+test_session_cipher_fallback_and_conflict (test_survey_tls.RegressionTests.test_session_cipher_fallback_and_conflict) ... ok
+test_shareable_log_matches_private_parse (test_survey_tls.RegressionTests.test_shareable_log_matches_private_parse) ... ok
+test_timeout_cannot_confirm_pqc (test_survey_tls.RegressionTests.test_timeout_cannot_confirm_pqc) ... ok
+test_unknown_group_is_not_classified_by_substring (test_survey_tls.RegressionTests.test_unknown_group_is_not_classified_by_substring) ... ok
+test_unregistered_cipher (test_survey_tls.RegressionTests.test_unregistered_cipher) ... ok
+test_x509_failure_blocks_partial_output (test_survey_tls.RegressionTests.test_x509_failure_blocks_partial_output) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.169s
+
+OK
+
+{
+  "direct_sites": 12,
+  "program_sites": 12,
+  "compared_fields_per_site": 10,
+  "field_comparisons": 120,
+  "matching_fields": 120,
+  "ip_differences": [
+    "www.naver.com",
+    "www.coupang.com",
+    "www.gmarket.co.kr"
+  ],
+  "certificate_differences": [],
+  "pqc_counts": {
+    "해당 연결에서 PQC 미사용": 8,
+    "적용 확인": 4
+  },
+  "tls_counts": {
+    "TLSv1.2": 5,
+    "TLSv1.3": 7
+  },
+  "initial_program_technical_fields_match_final": true,
+  "all_24_primary_leaf_certificates_decoded_independently": true,
+  "all_12_program_log_hashes_match": true,
+  "audit_completed_at": "2026-11-22T06:29:33.733474+09:00"
+}

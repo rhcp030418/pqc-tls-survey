@@ -1,0 +1,22 @@
+{
+  "program_version": "1.0.1",
+  "started_at": "2026-10-30T15:15:15.088+09:00",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "openssl_path": "C:\\msys64\\ucrt64\\bin\\openssl.EXE",
+  "openssl_sha256": "ce0c08bd3a302496d8138e577c62767aa9bf3c2b898f528d1097f25dd63ae04d",
+  "ca_sha256": "796f1389bfea13c0ed78f663b765baaff54a508e5483786bd6ece73c5e3e3cbe",
+  "ca_file": "C:\\Users\\cnscj\\Dropbox\\박도윤개인과제\\2026암프고\\pqc_survey_20261030\\evidence\\ca-bundle.pem",
+  "sites_sha256": "2026bc9d53cc98a21be917168fa04a05c1621aff9a075eef2fbe39e998f02968",
+  "groups_offered": "X25519MLKEM768:X25519:P-256:P-384",
+  "ipv4": true,
+  "port": 443,
+  "timeout_seconds": 25,
+  "forced_tls13": false,
+  "http_requests": 0,
+  "alpn": "미설정",
+  "retry": 0,
+  "session_resumption": false,
+  "source_sha256": "cc29971564fc8ac168ab626482e55d49ff16505a9e0ca1c314b81383b71cf1dd",
+  "ended_at": "2026-10-30T15:15:28.992+09:00"
+}
